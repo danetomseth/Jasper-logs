@@ -13,3 +13,4 @@
 {"t": 1796703656, "iso": "2026-12-08T04:20:55Z", "kind": "address", "target": "dw-st-dw", "text": "192.168.0.111 answers, but it's another device (74:ca:60:de:01:18), not the DW to ST radio, Double Wide end: something else took its address", "source": "watch"}
 {"t": 1796707856, "iso": "2026-12-08T05:30:55Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1796710862, "iso": "2026-12-08T06:21:02Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1796714462, "iso": "2026-12-08T07:21:02Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
