@@ -1,0 +1,60 @@
+# Wed Dec 2 2026, ranch time. Warnings and errors only; keys and logins taken out.
+00:20:22 jasper-trailcams: 328 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 8 more times, until 8:20 AM)
+08:20:26 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 61769)
+           (the same line 3 more times, until 8:20 AM)
+08:20:26 jasper-home: Traceback (most recent call last):
+           (the same line 3 more times, until 8:20 AM)
+08:20:26 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 3 more times, until 8:20 AM)
+09:20:09 jasper-trailcams: 330 listed, 1 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+09:20:12 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+09:49:14 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 65148)
+09:49:14 jasper-viewer: Exception occurred during processing of request from ('100.96.131.85', 65151)
+           (the same line 1 more time, until 9:49 AM)
+09:49:14 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+09:49:14 jasper-home: Traceback (most recent call last):
+09:49:14 jasper-viewer: Exception occurred during processing of request from ('100.96.131.85', 65155)
+           (the same line 2 more times, until 9:49 AM)
+09:49:14 jasper-viewer: Traceback (most recent call last):
+           (the same line 2 more times, until 9:49 AM)
+09:49:14 jasper-viewer: Exception occurred during processing of request from ('100.96.131.85', 65154)
+09:49:14 jasper-viewer: Traceback (most recent call last):
+           (the same line 2 more times, until 9:49 AM)
+09:49:14 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 5 more times, until 9:49 AM)
+10:20:09 jasper-trailcams: 330 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 3 more times, until 1:20 PM)
+13:20:16 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+14:20:09 jasper-trailcams: 342 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+14:56:16 jasper-firewatch: GLM OR_GLM-L2-LCFA_G18_s20263362248000_e20263362248200_c20263362248212.nc: ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='noaa-goes18.s3.amazonaws.com', port=443): Read timed out. (read timeout=60)"))
+15:20:12 jasper-trailcams: 350 listed, 4 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+15:20:15 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+16:20:09 jasper-trailcams: 298 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 5:20 PM)
+17:20:15 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+18:02:52 jasper-home: Exception occurred during processing of request from ('192.168.0.246', 53690)
+18:02:52 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+18:02:52 jasper-home: Traceback (most recent call last):
+18:02:52 jasper-home: Exception occurred during processing of request from ('192.168.0.246', 53699)
+18:02:52 jasper-home: Traceback (most recent call last):
+18:02:52 jasper-viewer: Exception occurred during processing of request from ('192.168.0.246', 53702)
+18:02:52 jasper-viewer: Traceback (most recent call last):
+18:02:52 jasper-viewer: Exception occurred during processing of request from ('192.168.0.246', 53701)
+18:02:52 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+18:02:52 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 1 more time, until 6:02 PM)
+18:02:52 jasper-viewer: Traceback (most recent call last):
+18:02:53 jasper-viewer: Exception occurred during processing of request from ('192.168.0.246', 53694)
+           (the same line 1 more time, until 6:02 PM)
+18:02:53 jasper-viewer: Traceback (most recent call last):
+           (the same line 1 more time, until 6:02 PM)
+18:02:53 jasper-viewer: Exception occurred during processing of request from ('192.168.0.246', 53691)
+18:02:53 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+18:02:53 jasper-viewer: Traceback (most recent call last):
+18:02:53 jasper-viewer: Exception occurred during processing of request from ('192.168.0.246', 53703)
+18:02:53 jasper-viewer: Traceback (most recent call last):
+18:02:53 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 2 more times, until 6:02 PM)
+18:20:09 jasper-trailcams: 318 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 5 more times, until 11:20 PM)

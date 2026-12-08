@@ -1,0 +1,400 @@
+{
+ "generated_iso": "2026-12-08T04:20:55Z",
+ "timezone": "America/Los_Angeles",
+ "watching": true,
+ "last_check": 1796703655.5839515,
+ "lan_ip": "192.168.0.121",
+ "boot": 1796432618.0,
+ "targets": [
+  {
+   "id": "server",
+   "name": "Ranch server",
+   "site": "dw",
+   "kind": "server",
+   "host": null,
+   "about": "The Alienware itself: up while it's on and this watch is running",
+   "ip": "192.168.0.121",
+   "ms": null,
+   "checked": null,
+   "detail": null,
+   "moved": false,
+   "since": 1796432620.267107,
+   "state": "up"
+  },
+  {
+   "id": "internet",
+   "name": "Internet",
+   "site": "dw",
+   "kind": "internet",
+   "host": null,
+   "about": "Starlink, out to Cloudflare and Google",
+   "ip": null,
+   "ms": 32.5,
+   "checked": 1796703655.5839515,
+   "detail": "answered by Cloudflare",
+   "moved": false,
+   "since": 1796703655.5839515,
+   "state": "up"
+  },
+  {
+   "id": "router",
+   "name": "Archer router",
+   "site": "dw",
+   "kind": "host",
+   "host": "192.168.0.1",
+   "about": "The ranch network's router, and the server's way onto it",
+   "ip": "192.168.0.1",
+   "ms": 0.6,
+   "checked": 1796703655.5839515,
+   "detail": null,
+   "moved": false,
+   "since": 1796703655.5839515,
+   "state": "up"
+  },
+  {
+   "id": "weather",
+   "name": "Weather station",
+   "site": "dw",
+   "kind": "weather",
+   "host": null,
+   "about": "The Double Wide station's uploads to the server (weather.db)",
+   "ip": null,
+   "ms": null,
+   "checked": 1796703655.5839515,
+   "detail": "last upload 44 s ago",
+   "moved": false,
+   "since": 1796432767.0,
+   "state": "up"
+  },
+  {
+   "id": "dw-st-dw",
+   "name": "DW to ST radio, Double Wide end",
+   "site": "dw",
+   "kind": "host",
+   "host": "192.168.0.111",
+   "about": "Beam Bridge 5 UR; its address isn't reserved, so it's found by its MAC",
+   "ip": "192.168.0.112",
+   "ms": 1.1,
+   "checked": 1796703655.5839515,
+   "detail": "answering at 192.168.0.112, not its usual 192.168.0.111 (found by its MAC); reserve 192.168.0.111 for it in the Archer",
+   "moved": true,
+   "since": 1796703655.5839515,
+   "state": "up"
+  },
+  {
+   "id": "dw-st-st",
+   "name": "DW to ST radio, ST end",
+   "site": "st",
+   "kind": "host",
+   "host": "192.168.0.172",
+   "about": "Beam Bridge 5 UR on ST's PoE injector; found by its MAC",
+   "ip": "192.168.0.128",
+   "ms": 3.4,
+   "checked": 1796703655.5839515,
+   "detail": "answering at 192.168.0.128, not its usual 192.168.0.172 (found by its MAC); reserve 192.168.0.172 for it in the Archer",
+   "moved": true,
+   "since": 1796703655.5839515,
+   "state": "up"
+  },
+  {
+   "id": "jasper-b",
+   "name": "Jasper B radio, ST end",
+   "site": "st",
+   "kind": "host",
+   "host": "192.168.0.155",
+   "about": "Beam Bridge 5 UR on ST's PoE injector, reserved at .155",
+   "ip": "192.168.0.155",
+   "ms": 4.1,
+   "checked": 1796703655.5839515,
+   "detail": null,
+   "moved": false,
+   "since": 1796703655.5839515,
+   "state": "up"
+  },
+  {
+   "id": "st-cerbo",
+   "name": "ST Cerbo GX",
+   "site": "st",
+   "kind": "host",
+   "host": "192.168.0.101",
+   "about": "Powered straight from ST's 12 V battery",
+   "ip": "192.168.0.101",
+   "ms": 2.9,
+   "checked": 1796703655.5839515,
+   "detail": null,
+   "moved": false,
+   "since": 1796591935.0,
+   "state": "up"
+  },
+  {
+   "id": "jasper-b-jb",
+   "name": "Jasper B radio, Juniper Butte end",
+   "site": "jb",
+   "kind": "host",
+   "host": "192.168.0.142",
+   "about": "Beam Bridge 5 UR; found by its MAC",
+   "ip": "192.168.0.208",
+   "ms": 4.2,
+   "checked": 1796703655.5839515,
+   "detail": "answering at 192.168.0.208, not its usual 192.168.0.142 (found by its MAC); reserve 192.168.0.142 for it in the Archer",
+   "moved": true,
+   "since": 1796703655.5839515,
+   "state": "up"
+  },
+  {
+   "id": "jb-cerbo",
+   "name": "Juniper Butte Cerbo GX",
+   "site": "jb",
+   "kind": "host",
+   "host": "192.168.0.125",
+   "about": "The repeater site's Victron system",
+   "ip": "192.168.0.125",
+   "ms": 11.0,
+   "checked": 1796703655.5839515,
+   "detail": null,
+   "moved": false,
+   "since": 1796598535.0,
+   "state": "up"
+  },
+  {
+   "id": "ptz",
+   "name": "PTZ camera",
+   "site": "jb",
+   "kind": "host",
+   "host": "192.168.0.228",
+   "about": "On Juniper Butte's solar battery",
+   "ip": "192.168.0.228",
+   "ms": null,
+   "checked": 1796703655.5839515,
+   "detail": "no answer at 192.168.0.228; its MAC isn't on the network either",
+   "moved": false,
+   "since": 1796703655.5839515,
+   "state": "never"
+  },
+  {
+   "id": "pond-pi",
+   "name": "Pond Pi",
+   "site": "pond",
+   "kind": "host",
+   "host": "192.168.0.106",
+   "about": "jasper-pond, the inverter's RS-485 bridge",
+   "ip": "192.168.0.106",
+   "ms": null,
+   "checked": 1796703655.5839515,
+   "detail": "no answer at 192.168.0.106; its MAC isn't on the network either",
+   "moved": false,
+   "since": 1796437763.385403,
+   "state": "down"
+  }
+ ],
+ "uptime": {
+  "server": {
+   "24h": 100.0,
+   "7d": 99.83,
+   "30d": 96.77
+  },
+  "internet": {
+   "24h": null,
+   "7d": null,
+   "30d": null
+  },
+  "router": {
+   "24h": null,
+   "7d": null,
+   "30d": null
+  },
+  "weather": {
+   "24h": 100.0,
+   "7d": 99.75,
+   "30d": 99.91
+  },
+  "dw-st-dw": {
+   "24h": null,
+   "7d": null,
+   "30d": null
+  },
+  "dw-st-st": {
+   "24h": null,
+   "7d": null,
+   "30d": null
+  },
+  "jasper-b": {
+   "24h": null,
+   "7d": null,
+   "30d": null
+  },
+  "st-cerbo": {
+   "24h": 100.0,
+   "7d": 99.5,
+   "30d": 99.5
+  },
+  "jasper-b-jb": {
+   "24h": null,
+   "7d": null,
+   "30d": null
+  },
+  "jb-cerbo": {
+   "24h": 100.0,
+   "7d": 60.23,
+   "30d": 57.06
+  },
+  "ptz": {
+   "24h": null,
+   "7d": null,
+   "30d": null
+  },
+  "pond-pi": {
+   "24h": 0.0,
+   "7d": 1.4,
+   "30d": 2.88
+  }
+ },
+ "blips": {},
+ "offsite": null,
+ "outages_7d": [
+  {
+   "start": 1796437763.385403,
+   "stop": null,
+   "ongoing": true,
+   "start_iso": "2026-12-05T02:29:23Z",
+   "stop_iso": null,
+   "seconds": 265892,
+   "lasted": "3 days 1 h",
+   "when": "Fri Dec 4, 6:29 PM until now",
+   "targets": [
+    "st-cerbo",
+    "jb-cerbo",
+    "pond-pi"
+   ],
+   "names": "ST Cerbo GX, Juniper Butte Cerbo GX and Pond Pi",
+   "cause": "Everything at ST and past it (Juniper Butte, Pond Conex) stopped answering. So it was the DW to ST radio link, ST's PoE injector (it latched off once, on Nov 5, 2026) or ST's battery.",
+   "seeded": false,
+   "each": [
+    {
+     "target": "pond-pi",
+     "start": 1796437763.385403,
+     "stop": 1796703655.5839515,
+     "seconds": 265892
+    },
+    {
+     "target": "jb-cerbo",
+     "start": 1796493714.0,
+     "stop": 1796494074.0,
+     "seconds": 360
+    },
+    {
+     "target": "st-cerbo",
+     "start": 1796493714.0,
+     "stop": 1796494074.0,
+     "seconds": 360
+    },
+    {
+     "target": "jb-cerbo",
+     "start": 1796494194.0,
+     "stop": 1796494494.0,
+     "seconds": 300
+    },
+    {
+     "target": "st-cerbo",
+     "start": 1796494194.0,
+     "stop": 1796494494.0,
+     "seconds": 300
+    },
+    {
+     "target": "jb-cerbo",
+     "start": 1796531274.0,
+     "stop": 1796531514.0,
+     "seconds": 240
+    },
+    {
+     "target": "st-cerbo",
+     "start": 1796531274.0,
+     "stop": 1796531514.0,
+     "seconds": 240
+    },
+    {
+     "target": "jb-cerbo",
+     "start": 1796570275.0,
+     "stop": 1796570455.0,
+     "seconds": 180
+    },
+    {
+     "target": "st-cerbo",
+     "start": 1796570275.0,
+     "stop": 1796570455.0,
+     "seconds": 180
+    },
+    {
+     "target": "jb-cerbo",
+     "start": 1796588875.0,
+     "stop": 1796598535.0,
+     "seconds": 9660
+    },
+    {
+     "target": "st-cerbo",
+     "start": 1796591695.0,
+     "stop": 1796591935.0,
+     "seconds": 240
+    },
+    {
+     "target": "pond-pi",
+     "start": 1796703655.5839515,
+     "stop": null,
+     "seconds": 0
+    }
+   ]
+  },
+  {
+   "start": 1796430066.0,
+   "stop": 1796433131.0,
+   "ongoing": false,
+   "start_iso": "2026-12-05T00:21:06Z",
+   "stop_iso": "2026-12-05T01:12:11Z",
+   "seconds": 3065,
+   "lasted": "51 min",
+   "when": "Fri Dec 4, 4:21 PM to 5:12 PM",
+   "targets": [
+    "server",
+    "weather",
+    "st-cerbo",
+    "jb-cerbo",
+    "pond-pi"
+   ],
+   "names": "Ranch server, Weather station, ST Cerbo GX, Juniper Butte Cerbo GX and Pond Pi",
+   "cause": "Everything at ST and past it (Juniper Butte, Pond Conex) stopped answering. So it was the DW to ST radio link, ST's PoE injector (it latched off once, on Nov 5, 2026) or ST's battery.",
+   "seeded": true,
+   "each": [
+    {
+     "target": "weather",
+     "start": 1796430066.0,
+     "stop": 1796431551.0,
+     "seconds": 1485
+    },
+    {
+     "target": "server",
+     "start": 1796431579.208079,
+     "stop": 1796432620.267107,
+     "seconds": 1041
+    },
+    {
+     "target": "jb-cerbo",
+     "start": 1796432620.267107,
+     "stop": 1796433131.0,
+     "seconds": 511
+    },
+    {
+     "target": "pond-pi",
+     "start": 1796432620.267107,
+     "stop": 1796433099.9187708,
+     "seconds": 480
+    },
+    {
+     "target": "st-cerbo",
+     "start": 1796432620.267107,
+     "stop": 1796433131.0,
+     "seconds": 511
+    }
+   ]
+  }
+ ]
+}

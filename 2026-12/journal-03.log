@@ -1,0 +1,127 @@
+# Thu Dec 3 2026, ranch time. Warnings and errors only; keys and logins taken out.
+00:20:09 jasper-trailcams: 318 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 3 more times, until 3:20 AM)
+03:21:27 jasper-firewatch: GLM OR_GLM-L2-LCFA_G18_s20263371117200_e20263371117400_c20263371117415.nc: ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='noaa-goes18.s3.amazonaws.com', port=443): Read timed out. (read timeout=60)"))
+03:21:27 jasper-firewatch: GLM OR_GLM-L2-LCFA_G18_s20263371117400_e20263371118000_c20263371118017.nc: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'noaa-goes18.s3.amazonaws.com\', port=443): Max retries exceeded with url: /GLM-L2-LCFA/2026/337/11/OR_GLM-L2-LCFA_G18_s20263371117400_e20263371118000_c20263371118017.nc (Caused by NameResolutionError("HTTPSConnection(host=\'noaa-goes18.s3.amazonaws.com\', port=443): Failed to resolve \'noaa-goes18.s3.amazonaws.com\' ([Errno -2] Name or service not known)"))'))
+           (the same line 5 more times, until 3:21 AM)
+03:21:27 jasper-firewatch: OEM: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'services.arcgis.com\', port=443): Max retries exceeded with url: /uUvqNMGPm7axC2dD/arcgis/rest/services/Fire_Evacuation_Areas_Public/FeatureServer/0/query?geometry=-119.908673%2C44.553073%2C-119.776121%2C44.637177&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&where=1%3D1&outFields=Fire_Name%2CFire_Evacuation_Level%2CCounty%2CEvac_Area_Name%2CHazardType&outSR=4326&maxAllowableOffset=0.0005&f=geojson (Caused by NameResolutionError("HTTPSConnection(host=\'services.arcgis.com\', port=443): Failed to re
+04:20:10 jasper-trailcams: 318 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+04:59:00 jasper-home: Exception occurred during processing of request from ('192.168.0.246', 63450)
+04:59:00 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+04:59:00 jasper-home: Traceback (most recent call last):
+04:59:00 jasper-home: Exception occurred during processing of request from ('192.168.0.246', 63453)
+04:59:00 jasper-home: Traceback (most recent call last):
+04:59:00 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+05:20:09 jasper-trailcams: 318 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 3 more times, until 8:20 AM)
+08:20:13 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+09:20:09 jasper-trailcams: 324 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 10:20 AM)
+10:20:12 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+11:05:11 jasper-firewatch: FIRMS: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'firms.modaps.eosdis.nasa.gov\', port=443): Max retries exceeded with url: /api/area/csv/[redacted]/VIIRS_NOAA20_NRT/-120.517,44.119,-119.167,45.072/1 (Caused by NewConnectionError("HTTPSConnection(host=\'firms.modaps.eosdis.nasa.gov\', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))'))
+11:20:09 jasper-trailcams: 326 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+11:50:37 jasper-firewatch: GLM OR_GLM-L2-LCFA_G18_s20263371944200_e20263371944400_c20263371944420.nc: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'noaa-goes18.s3.amazonaws.com\', port=443): Max retries exceeded with url: /GLM-L2-LCFA/2026/337/19/OR_GLM-L2-LCFA_G18_s20263371944200_e20263371944400_c20263371944420.nc (Caused by NameResolutionError("HTTPSConnection(host=\'noaa-goes18.s3.amazonaws.com\', port=443): Failed to resolve \'noaa-goes18.s3.amazonaws.com\' ([Errno -3] Temporary failure in name resolution)"))'))
+11:51:43 jasper-firewatch: GLM OR_GLM-L2-LCFA_G18_s20263371947200_e20263371947400_c20263371947413.nc: ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='noaa-goes18.s3.amazonaws.com', port=443): Read timed out. (read timeout=60)"))
+11:51:53 jasper-firewatch: GLM OR_GLM-L2-LCFA_G18_s20263371947400_e20263371948000_c20263371948009.nc: ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\'noaa-goes18.s3.amazonaws.com\', port=443): Max retries exceeded with url: /GLM-L2-LCFA/2026/337/19/OR_GLM-L2-LCFA_G18_s20263371947400_e20263371948000_c20263371948009.nc (Caused by NameResolutionError("HTTPSConnection(host=\'noaa-goes18.s3.amazonaws.com\', port=443): Failed to resolve \'noaa-goes18.s3.amazonaws.com\' ([Errno -3] Temporary failure in name resolution)"))'))
+11:55:16 jasper-firewatch: WFIGS: HTTPSConnectionPool(host='services3.arcgis.com', port=443): Max retries exceeded with url: /T4QMspbfLg3qTGWY/arcgis/rest/services/WFIGS_Interagency_Perimeters_Current/FeatureServer/0/query?geometry=-119.83195316216216%2C44.56304305984556&geometryType=esriGeometryPoint&inSR=4326&distance=46&units=esriSRUnit_StatuteMile&spatialRel=esriSpatialRelIntersects&where=attr_IncidentTypeCategory+IN+%28%27WF%27%2C%27CX%27%2C%27RX%27%29&outFields=attr_IrwinID&outSR=4326&f=geojson (Caused by NameResolutionError("HTTPSConnection(host='services3.arcgis.com', port=443): Failed to resolve 'services3.arcg
+11:55:26 jasper-firewatch: WildWeb HTTPSConnectionPool(host='snknmqmon6.execute-api.us-west-2.amazonaws.com', port=443): Max retries exceeded with url: /centers/ORCOC/incidents (Caused by NameResolutionError("HTTPSConnection(host='snknmqmon6.execute-api.us-west-2.amazonaws.com', port=443): Failed to resolve 'snknmqmon6.execute-api.us-west-2.amazonaws.com' ([Errno -3] Temporary failure in name resolution)"))
+11:55:36 jasper-firewatch: WildWeb HTTPSConnectionPool(host='snknmqmon6.execute-api.us-west-2.amazonaws.com', port=443): Max retries exceeded with url: /centers/ORJDCC/incidents (Caused by NameResolutionError("HTTPSConnection(host='snknmqmon6.execute-api.us-west-2.amazonaws.com', port=443): Failed to resolve 'snknmqmon6.execute-api.us-west-2.amazonaws.com' ([Errno -3] Temporary failure in name resolution)"))
+11:55:46 jasper-firewatch: WildWeb HTTPSConnectionPool(host='snknmqmon6.execute-api.us-west-2.amazonaws.com', port=443): Max retries exceeded with url: /centers/ORBMC/incidents (Caused by NameResolutionError("HTTPSConnection(host='snknmqmon6.execute-api.us-west-2.amazonaws.com', port=443): Failed to resolve 'snknmqmon6.execute-api.us-west-2.amazonaws.com' ([Errno -3] Temporary failure in name resolution)"))
+11:55:56 jasper-firewatch: WildWeb HTTPSConnectionPool(host='snknmqmon6.execute-api.us-west-2.amazonaws.com', port=443): Max retries exceeded with url: /centers/ORBIC/incidents (Caused by NameResolutionError("HTTPSConnection(host='snknmqmon6.execute-api.us-west-2.amazonaws.com', port=443): Failed to resolve 'snknmqmon6.execute-api.us-west-2.amazonaws.com' ([Errno -3] Temporary failure in name resolution)"))
+12:20:09 jasper-trailcams: 326 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 1:20 PM)
+14:00:28 jasper-viewer: Exception occurred during processing of request from ('100.96.131.85', 53403)
+14:00:28 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+14:00:28 jasper-viewer: Traceback (most recent call last):
+14:00:28 jasper-viewer: Exception occurred during processing of request from ('100.96.131.85', 53401)
+14:00:28 jasper-viewer: Traceback (most recent call last):
+14:00:28 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+14:00:28 jasper-viewer: Exception occurred during processing of request from ('100.96.131.85', 53402)
+14:00:28 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 53404)
+14:00:28 jasper-solar: Exception occurred during processing of request from ('100.96.131.85', 53405)
+14:00:28 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+14:00:28 jasper-viewer: Traceback (most recent call last):
+14:00:28 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 53400)
+14:00:28 jasper-home: Traceback (most recent call last):
+           (the same line 1 more time, until 2:00 PM)
+14:00:28 jasper-solar: Traceback (most recent call last):
+14:00:28 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 1 more time, until 2:00 PM)
+14:00:28 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
+14:01:03 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 53420)
+           (the same line 2 more times, until 2:01 PM)
+14:01:03 jasper-home: Traceback (most recent call last):
+           (the same line 2 more times, until 2:01 PM)
+14:01:03 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 2 more times, until 2:01 PM)
+14:20:10 jasper-trailcams: 326 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+15:01:50 init.scope: Stopping jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back...
+15:01:50 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+15:01:50 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+15:01:51 init.scope: Stopped jasper-solar.service - Jasper solar dashboard on port 8081 (ranch network and Tailscale only).
+15:01:51 init.scope: Stopped jasper-weather.service - Jasper ranch weather on port 8082: takes the Double Wide station's uploads (ranch network and Tailscale only).
+15:01:51 init.scope: Stopped jasper-home.service - Jasper ranch server home page on port 80 (ranch network and Tailscale only).
+15:01:51 init.scope: Stopped jasper-ptz.service - Jasper Juniper Butte camera: fire watching, smoke check, live view and controls on port 8083 (ranch network and Tailscale only).
+15:01:51 init.scope: Stopped jasper-viewer.service - Jasper trail cam viewer and map on port 8080 (ranch network and Tailscale only).
+15:01:51 init.scope: Stopping jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back...
+15:01:51 init.scope: Stopped jasper-board.service - Jasper ranch board on port 8084: tasks, chat and calendar for the ranch, with Ranch AI (ranch network and Tailscale only).
+15:01:51 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+15:01:51 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+15:01:54 jasper-ptz: Camera not answering: OnvifError: http://192.168.0.228:8080/onvif/device_service: nothing answered (ConnectionError)
+15:03:27 jasper-viewer: Exception occurred during processing of request from ('192.168.0.109', 55141)
+           (the same line 1 more time, until 3:03 PM)
+15:03:27 jasper-home: Exception occurred during processing of request from ('192.168.0.109', 55138)
+           (the same line 1 more time, until 3:03 PM)
+15:03:27 jasper-viewer: Exception occurred during processing of request from ('192.168.0.109', 55142)
+15:03:27 jasper-home: Traceback (most recent call last):
+15:03:27 jasper-viewer: Exception occurred during processing of request from ('192.168.0.109', 55143)
+15:03:27 jasper-home: Traceback (most recent call last):
+15:03:27 jasper-viewer: Traceback (most recent call last):
+           (the same line 2 more times, until 3:03 PM)
+15:03:27 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 1 more time, until 3:03 PM)
+15:03:27 jasper-viewer: Traceback (most recent call last):
+15:03:27 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 3 more times, until 3:03 PM)
+15:20:11 jasper-trailcams: 330 listed, 2 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+15:20:13 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+15:29:38 jasper-home: Exception occurred during processing of request from ('192.168.0.109', 55660)
+15:29:38 jasper-solar: Exception occurred during processing of request from ('192.168.0.109', 55665)
+15:29:38 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+15:29:38 jasper-home: Traceback (most recent call last):
+15:29:38 jasper-solar: Traceback (most recent call last):
+15:29:38 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
+16:20:09 jasper-trailcams: 98 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 5:20 PM)
+17:20:14 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+17:20:22 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+18:02:40 jasper-home: Exception occurred during processing of request from ('100.101.221.44', 49922)
+18:02:40 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+18:02:40 jasper-home: Traceback (most recent call last):
+18:20:10 jasper-trailcams: 106 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 3 more times, until 9:20 PM)
+22:18:44 init.scope: Stopped jasper-board.service - Jasper ranch board on port 8084: tasks, chat and calendar for the ranch, with Ranch AI (ranch network and Tailscale only).
+22:18:44 init.scope: Stopped jasper-home.service - Jasper ranch server home page on port 80 (ranch network and Tailscale only).
+22:18:44 init.scope: Stopped jasper-ptz.service - Jasper Juniper Butte camera: fire watching, smoke check, live view and controls on port 8083 (ranch network and Tailscale only).
+22:18:44 init.scope: Stopped jasper-solar.service - Jasper solar dashboard on port 8081 (ranch network and Tailscale only).
+22:18:44 init.scope: Stopped jasper-viewer.service - Jasper trail cam viewer and map on port 8080 (ranch network and Tailscale only).
+22:18:44 init.scope: Stopped jasper-weather.service - Jasper ranch weather on port 8082: takes the Double Wide station's uploads (ranch network and Tailscale only).
+22:18:48 jasper-ptz: Camera not answering: OnvifError: http://192.168.0.228:8080/onvif/device_service: nothing answered (ConnectionError)
+22:18:52 init.scope: Stopped jasper-board.service - Jasper ranch board on port 8084: tasks, chat and calendar for the ranch, with Ranch AI (ranch network and Tailscale only).
+22:18:52 init.scope: Stopped jasper-solar.service - Jasper solar dashboard on port 8081 (ranch network and Tailscale only).
+22:18:52 init.scope: Stopped jasper-home.service - Jasper ranch server home page on port 80 (ranch network and Tailscale only).
+22:18:52 init.scope: Stopped jasper-weather.service - Jasper ranch weather on port 8082: takes the Double Wide station's uploads (ranch network and Tailscale only).
+22:20:10 jasper-trailcams: 110 listed, 1 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+22:20:12 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+22:20:20 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+22:30:04 jasper-trailcams: Stopped after 0 of 1: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChgDPw9aUXmBxFJqc1tE5'}
+22:30:06 jasper-trailcams: Failed: trailcam_antlers.py
+22:30:06 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+22:30:06 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+22:30:06 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+23:20:10 jasper-trailcams: 110 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+23:20:13 jasper-trailcams: Stopped after 0 of 1: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChgHDmeWZYjfbgyaCBcwz'}
+23:20:15 jasper-trailcams: Failed: trailcam_antlers.py
+23:20:15 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+23:20:15 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+23:20:15 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.

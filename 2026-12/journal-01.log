@@ -1,0 +1,60 @@
+# Tue Dec 1 2026, ranch time. Warnings and errors only; keys and logins taken out.
+00:20:05 jasper-trailcams: 116 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 7 more times, until 7:20 AM)
+07:20:11 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+07:20:19 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+08:20:08 jasper-trailcams: 118 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+08:49:52 nut-driver@ranch: ups_status_set: seems that UPS [ranch] is in OL+DISCHRG state now. Is it calibrating (perhaps you want to set 'onlinedischarge_calibration' option)? Note that some UPS models (e.g. CyberPower UT series) emit OL+DISCHRG when in fact offline/on-battery (perhaps you want to set 'onlinedischarge' option).
+09:20:08 jasper-trailcams: 118 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+10:10:29 jasper-firewatch: OEM: RuntimeError('200 \'{"error":{"code":429,"message":"Unable to perform query. Too many requests.","details":["API calls quota exceeded (7576 \'')
+10:20:09 jasper-trailcams: 118 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 11:20 AM)
+11:20:25 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+12:10:32 jasper-firewatch: OEM: RuntimeError('200 \'{"error":{"code":429,"message":"Unable to perform query. Too many requests.","details":["API calls quota exceeded (7775 \'')
+12:12:37 jasper-firewatch: [WARNING] hotspot 8.9 mi N of the ranch at 2026-12-01T20:05:00Z (VIIRS_NOAA20_NRT) 44.751,-119.8975
+12:15:33 jasper-firewatch: OEM: RuntimeError('200 \'{"error":{"code":429,"message":"Unable to perform query. Too many requests.","details":["API calls quota exceeded (8261 \'')
+12:20:17 jasper-trailcams: 192 listed, 12 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+12:20:20 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+12:20:29 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+12:25:24 jasper-firewatch: OEM: RuntimeError('200 \'{"error":{"code":429,"message":"Unable to perform query. Too many requests.","details":["API calls quota exceeded (7974 \'')
+           (the same line 1 more time, until 12:30 PM)
+12:52:32 jasper-firewatch: [WARNING] hotspot 4.1 mi NW of the ranch at 2026-12-01T20:48:00Z (VIIRS_NOAA21_NRT) 44.6257,-119.9839
+           (the same line 4 more times, until 12:52 PM)
+13:20:24 jasper-trailcams: 248 listed, 28 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+13:20:26 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+13:20:36 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+14:20:17 jasper-trailcams: 278 listed, 15 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+14:20:19 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+14:20:28 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+15:20:09 jasper-trailcams: 278 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 2 more times, until 5:20 PM)
+17:20:16 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+17:20:26 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+18:20:11 jasper-trailcams: 272 listed, 1 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+18:20:13 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+19:20:17 jasper-trailcams: 328 listed, 14 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+19:20:20 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+20:20:09 jasper-trailcams: 328 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 9:20 PM)
+22:09:25 init.scope: Stopped jasper-board.service - Jasper ranch board on port 8084: tasks, chat and calendar for the ranch, with Ranch AI (ranch network and Tailscale only).
+22:09:25 init.scope: Stopped jasper-home.service - Jasper ranch server home page on port 80 (ranch network and Tailscale only).
+22:09:25 init.scope: Stopped jasper-ptz.service - Jasper Juniper Butte camera: fire watching, smoke check, live view and controls on port 8083 (ranch network and Tailscale only).
+22:09:25 init.scope: Stopped jasper-solar.service - Jasper solar dashboard on port 8081 (ranch network and Tailscale only).
+22:09:25 init.scope: Stopping jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back...
+22:09:25 init.scope: Stopped jasper-weather.service - Jasper ranch weather on port 8082: takes the Double Wide station's uploads (ranch network and Tailscale only).
+22:09:25 init.scope: Stopped jasper-viewer.service - Jasper trail cam viewer and map on port 8080 (ranch network and Tailscale only).
+22:09:26 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+22:09:26 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+22:09:29 jasper-ptz: Camera not answering: OnvifError: http://192.168.0.228:8080/onvif/device_service: nothing answered (ConnectionError)
+22:09:34 init.scope: Stopped jasper-board.service - Jasper ranch board on port 8084: tasks, chat and calendar for the ranch, with Ranch AI (ranch network and Tailscale only).
+22:09:34 init.scope: Stopped jasper-home.service - Jasper ranch server home page on port 80 (ranch network and Tailscale only).
+22:09:34 init.scope: Stopped jasper-ptz.service - Jasper Juniper Butte camera: fire watching, smoke check, live view and controls on port 8083 (ranch network and Tailscale only).
+22:09:34 init.scope: Stopped jasper-solar.service - Jasper solar dashboard on port 8081 (ranch network and Tailscale only).
+22:09:34 init.scope: Stopping jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back...
+22:09:34 init.scope: Stopped jasper-viewer.service - Jasper trail cam viewer and map on port 8080 (ranch network and Tailscale only).
+22:09:34 init.scope: Stopped jasper-weather.service - Jasper ranch weather on port 8082: takes the Double Wide station's uploads (ranch network and Tailscale only).
+22:09:34 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+22:09:34 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+22:09:38 jasper-ptz: Camera not answering: OnvifError: http://192.168.0.228:8080/onvif/device_service: nothing answered (ConnectionError)
+22:20:09 jasper-trailcams: 328 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 11:20 PM)

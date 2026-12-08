@@ -1,0 +1,49 @@
+# Tue Nov 24 2026, ranch time. Warnings and errors only; keys and logins taken out.
+00:20:18 jasper-trailcams: 402 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 7 more times, until 7:20 AM)
+07:20:13 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+08:20:09 jasper-trailcams: 406 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 2 more times, until 10:20 AM)
+10:20:12 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+11:20:09 jasper-trailcams: 408 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 2 more times, until 1:20 PM)
+13:20:16 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+14:20:11 jasper-trailcams: 424 listed, 1 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+14:20:13 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+15:20:13 jasper-trailcams: 432 listed, 4 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+15:20:15 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+16:20:09 jasper-trailcams: 260 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 5:20 PM)
+17:20:15 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+18:20:13 jasper-trailcams: 316 listed, 8 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+18:20:16 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+18:20:25 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+19:20:16 jasper-trailcams: 368 listed, 13 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+19:20:19 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+20:20:10 jasper-trailcams: 376 listed, 2 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+20:20:13 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+20:20:21 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+21:20:10 jasper-trailcams: 384 listed, 2 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+21:20:13 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+21:20:21 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+21:35:05 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 56817)
+           (the same line 2 more times, until 9:35 PM)
+21:35:05 jasper-home: Traceback (most recent call last):
+           (the same line 2 more times, until 9:35 PM)
+21:35:05 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 2 more times, until 9:35 PM)
+21:35:52 jasper-viewer: Exception occurred during processing of request from ('100.96.131.85', 49286)
+           (the same line 1 more time, until 9:35 PM)
+21:35:52 jasper-viewer: Traceback (most recent call last):
+21:35:52 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 49284)
+           (the same line 1 more time, until 9:35 PM)
+21:35:52 jasper-home: Traceback (most recent call last):
+           (the same line 1 more time, until 9:35 PM)
+21:35:52 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+21:35:52 jasper-viewer: Traceback (most recent call last):
+21:35:52 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 1 more time, until 9:35 PM)
+21:35:52 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+22:20:10 jasper-trailcams: 396 listed, 3 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+22:20:13 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+23:20:09 jasper-trailcams: 396 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback

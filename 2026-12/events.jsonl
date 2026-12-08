@@ -1,0 +1,13 @@
+{"t": 1796424207, "iso": "2026-12-04T22:43:26Z", "kind": "pi", "target": "pond-pi", "text": "jasper-pond: Started up after being off about 26 days (power cut or unplugged)", "source": "pis"}
+{"t": 1796427820, "iso": "2026-12-04T23:43:39Z", "kind": "pi", "target": "pond-pi", "text": "jasper-pond: Inverter stopped answering: no reply on the RS-485 wires", "source": "pis"}
+{"t": 1796429942, "iso": "2026-12-05T00:19:02Z", "kind": "power", "target": "server", "text": "Power out: the server went on the UPS battery", "source": "ups"}
+{"t": 1796430070, "iso": "2026-12-05T00:21:09Z", "kind": "power", "target": "server", "text": "Power back after 2 min", "source": "ups"}
+{"t": 1796431612, "iso": "2026-12-05T00:46:51Z", "kind": "pi", "target": "pond-pi", "text": "jasper-pond: Couldn't reach the server for 24 min while it stayed on (the radio link or the server was down)", "source": "pis"}
+{"t": 1796432620, "iso": "2026-12-05T01:03:40Z", "kind": "boot", "target": "server", "text": "Server started at Fri Dec 4, 5:03 PM after being off 17 min: the power went out and it lost power before it could shut down", "source": "seed"}
+{"t": 1796703655, "iso": "2026-12-08T04:20:55Z", "kind": "watch", "target": "server", "text": "The outage watch started", "source": "watch"}
+{"t": 1796703655, "iso": "2026-12-08T04:20:55Z", "kind": "seed", "target": null, "text": "History before the outage watch filled in from jasper-pond's reports, the solar dashboard's readings, the station's uploads, the server's boot log", "source": "seed"}
+{"t": 1796703656, "iso": "2026-12-08T04:20:55Z", "kind": "server-address", "target": "server", "text": "The server's ranch address is 192.168.0.121", "source": "watch"}
+{"t": 1796703656, "iso": "2026-12-08T04:20:55Z", "kind": "address", "target": "jasper-b-jb", "text": "Jasper B radio, Juniper Butte end moved from 192.168.0.142 to 192.168.0.208 (found by its MAC)", "source": "watch"}
+{"t": 1796703656, "iso": "2026-12-08T04:20:55Z", "kind": "address", "target": "dw-st-st", "text": "DW to ST radio, ST end moved from 192.168.0.172 to 192.168.0.128 (found by its MAC)", "source": "watch"}
+{"t": 1796703656, "iso": "2026-12-08T04:20:55Z", "kind": "address", "target": "dw-st-dw", "text": "DW to ST radio, Double Wide end moved from 192.168.0.111 to 192.168.0.112 (found by its MAC)", "source": "watch"}
+{"t": 1796703656, "iso": "2026-12-08T04:20:55Z", "kind": "address", "target": "dw-st-dw", "text": "192.168.0.111 answers, but it's another device (74:ca:60:de:01:18), not the DW to ST radio, Double Wide end: something else took its address", "source": "watch"}

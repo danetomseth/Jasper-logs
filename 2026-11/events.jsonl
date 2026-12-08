@@ -1,0 +1,10 @@
+{"t": 1793984483, "iso": "2026-11-06T17:01:23Z", "kind": "pi", "target": "pond-pi", "text": "jasper-pond: Couldn't reach the server for 9 h while it stayed on (the radio link or the server was down)", "source": "pis"}
+{"t": 1793996967, "iso": "2026-11-06T20:29:27Z", "kind": "boot", "target": "server", "text": "Server started at Fri Nov 6, 12:29 PM after being off 3 h 29 min: it lost power or froze (its log just stops, with no shutdown)", "source": "seed"}
+{"t": 1794017557, "iso": "2026-11-07T02:12:37Z", "kind": "boot", "target": "server", "text": "Server started at Fri Nov 6, 6:12 PM after being off 14 s: it was shut down", "source": "seed"}
+{"t": 1794166892, "iso": "2026-11-08T19:41:31Z", "kind": "pi", "target": "pond-pi", "text": "jasper-pond: Couldn't reach the server for 13 min while it stayed on (the radio link or the server was down)", "source": "pis"}
+{"t": 1794167259, "iso": "2026-11-08T19:47:39Z", "kind": "boot", "target": "server", "text": "Server started at Sun Nov 8, 11:47 AM after being off 7 min: it was shut down", "source": "seed"}
+{"t": 1794167522, "iso": "2026-11-08T19:52:02Z", "kind": "boot", "target": "server", "text": "Server started at Sun Nov 8, 11:52 AM after being off 3 min: it lost power or froze (its log just stops, with no shutdown)", "source": "seed"}
+{"t": 1794176278, "iso": "2026-11-08T22:17:57Z", "kind": "pi", "target": "pond-pi", "text": "jasper-pond: Couldn't reach the server for 26 days while it stayed on (the radio link or the server was down)", "source": "pis"}
+{"t": 1794707469, "iso": "2026-11-15T01:51:09Z", "kind": "boot", "target": "server", "text": "Server started at Sat Nov 14, 5:51 PM after being off 22 h 49 min: it was shut down", "source": "seed"}
+{"t": 1794962860, "iso": "2026-11-18T00:47:40Z", "kind": "power", "target": "server", "text": "Power out: the server went on the UPS battery", "source": "ups"}
+{"t": 1794962862, "iso": "2026-11-18T00:47:42Z", "kind": "power", "target": "server", "text": "Power back after 2 s", "source": "ups"}

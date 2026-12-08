@@ -1,0 +1,135 @@
+# Ranch outage log
+
+Written by the ranch server (outages/watch.py) at Mon Dec 7 2026, 8:20 PM PST. Times are ranch time (America/Los_Angeles). Outages shorter than 2 minutes are counted, not listed.
+
+## Now
+
+- Double Wide / Ranch server: answering, since Fri Dec 4, 5:03 PM, 192.168.0.121
+- Double Wide / Internet: answering, since Mon Dec 7, 8:20 PM, 32 ms, answered by Cloudflare
+- Double Wide / Archer router: answering, since Mon Dec 7, 8:20 PM, 1 ms, 192.168.0.1
+- Double Wide / Weather station: answering, since Fri Dec 4, 5:06 PM, last upload 44 s ago
+- Double Wide / DW to ST radio, Double Wide end: answering, since Mon Dec 7, 8:20 PM, 1 ms, 192.168.0.112, answering at 192.168.0.112, not its usual 192.168.0.111 (found by its MAC); reserve 192.168.0.111 for it in the Archer
+- ST / DW to ST radio, ST end: answering, since Mon Dec 7, 8:20 PM, 3 ms, 192.168.0.128, answering at 192.168.0.128, not its usual 192.168.0.172 (found by its MAC); reserve 192.168.0.172 for it in the Archer
+- ST / Jasper B radio, ST end: answering, since Mon Dec 7, 8:20 PM, 4 ms, 192.168.0.155
+- ST / ST Cerbo GX: answering, since Sun Dec 6, 1:18 PM, 3 ms, 192.168.0.101
+- Juniper Butte / Jasper B radio, Juniper Butte end: answering, since Mon Dec 7, 8:20 PM, 4 ms, 192.168.0.208, answering at 192.168.0.208, not its usual 192.168.0.142 (found by its MAC); reserve 192.168.0.142 for it in the Archer
+- Juniper Butte / Juniper Butte Cerbo GX: answering, since Sun Dec 6, 3:08 PM, 11 ms, 192.168.0.125
+- Juniper Butte / PTZ camera: has never answered, 192.168.0.228, no answer at 192.168.0.228; its MAC isn't on the network either
+- Pond Conex / Pond Pi: DOWN, since Fri Dec 4, 6:29 PM, 192.168.0.106, no answer at 192.168.0.106; its MAC isn't on the network either
+
+## Outages, last 90 days
+
+### Fri Dec 4, 6:29 PM until now (3 days 1 h, still going)
+
+Down: ST Cerbo GX, Juniper Butte Cerbo GX and Pond Pi
+
+Likely: Everything at ST and past it (Juniper Butte, Pond Conex) stopped answering. So it was the DW to ST radio link, ST's PoE injector (it latched off once, on Nov 5, 2026) or ST's battery.
+
+- Pond Pi: 6:29 PM to 8:20 PM (3 days 1 h)
+- Juniper Butte Cerbo GX: 10:01 AM to 10:07 AM (6 min)
+- ST Cerbo GX: 10:01 AM to 10:07 AM (6 min)
+- Juniper Butte Cerbo GX: 10:09 AM to 10:14 AM (5 min)
+- ST Cerbo GX: 10:09 AM to 10:14 AM (5 min)
+- Juniper Butte Cerbo GX: 8:27 PM to 8:31 PM (4 min)
+- ST Cerbo GX: 8:27 PM to 8:31 PM (4 min)
+- Juniper Butte Cerbo GX: 7:17 AM to 7:20 AM (3 min)
+- ST Cerbo GX: 7:17 AM to 7:20 AM (3 min)
+- Juniper Butte Cerbo GX: 12:27 PM to 3:08 PM (2 h 41 min)
+- ST Cerbo GX: 1:14 PM to 1:18 PM (4 min)
+- Pond Pi: 8:20 PM still down (0 s)
+
+### Fri Dec 4, 4:21 PM to 5:12 PM (51 min)
+
+Down: Ranch server, Weather station, ST Cerbo GX, Juniper Butte Cerbo GX and Pond Pi (worked out afterwards from other records)
+
+Likely: Everything at ST and past it (Juniper Butte, Pond Conex) stopped answering. So it was the DW to ST radio link, ST's PoE injector (it latched off once, on Nov 5, 2026) or ST's battery.
+
+- Weather station: 4:21 PM to 4:45 PM (25 min)
+- Ranch server: 4:46 PM to 5:03 PM (17 min)
+- Juniper Butte Cerbo GX: 5:03 PM to 5:12 PM (9 min)
+- Pond Pi: 5:03 PM to 5:11 PM (8 min)
+- ST Cerbo GX: 5:03 PM to 5:12 PM (9 min)
+
+### Sun Nov 8, 2:19 PM to Fri Dec 4, 3:43 PM (26 days 1 h)
+
+Down: Ranch server, Juniper Butte Cerbo GX and Pond Pi (worked out afterwards from other records)
+
+Likely: The ranch server was off: it was shut down. Nothing was checked while it was off.
+
+- Pond Pi: 2:19 PM to 7:03 PM (5 days 4 h)
+- Ranch server: 7:02 PM to 5:51 PM (22 h 49 min)
+- Pond Pi: 5:51 PM to 3:43 PM (19 days 21 h)
+- Juniper Butte Cerbo GX: 9:07 PM to 7:31 AM (3 days 10 h)
+- Juniper Butte Cerbo GX: 7:33 AM to 7:57 AM (24 min)
+- Juniper Butte Cerbo GX: 8:00 AM to 8:21 AM (21 min)
+- Juniper Butte Cerbo GX: 8:22 AM to 8:26 AM (4 min)
+- Juniper Butte Cerbo GX: 3:10 PM to 11:50 AM (8 days 20 h)
+- Juniper Butte Cerbo GX: 11:51 AM to 11:56 AM (5 min)
+
+### Sun Nov 8, 11:40 AM to 12:03 PM (23 min)
+
+Down: Ranch server, Weather station, Juniper Butte Cerbo GX and Pond Pi (worked out afterwards from other records)
+
+Likely: Everything at Juniper Butte and past it (Pond Conex) stopped answering. So it was somewhere between the Double Wide and Juniper Butte: the DW to ST radio link, ST's PoE injector (it latched off once, on Nov 5, 2026) or ST's battery, or the Jasper B radio link (ST to Juniper Butte) or Juniper Butte's power. The weather station stopped uploading to the server (the console, its Wi-Fi or its power).
+
+- Ranch server: 11:40 AM to 11:47 AM (7 min)
+- Juniper Butte Cerbo GX: 11:47 AM to 11:49 AM (2 min)
+- Ranch server: 11:48 AM to 11:52 AM (3 min)
+- Juniper Butte Cerbo GX: 11:52 AM to 11:56 AM (4 min)
+- Pond Pi: 11:52 AM to 11:55 AM (3 min)
+- Weather station: 11:52 AM to 12:03 PM (12 min)
+
+### Fri Nov 6, 9:00 AM to 6:13 PM (9 h 13 min)
+
+Down: Ranch server, Weather station, Juniper Butte Cerbo GX and Pond Pi (worked out afterwards from other records)
+
+Likely: The ranch server was off: it lost power or froze (its log just stops, with no shutdown). Nothing was checked while it was off.
+
+- Ranch server: 9:00 AM to 12:29 PM (3 h 29 min)
+- Juniper Butte Cerbo GX: 12:29 PM to 6:13 PM (5 h 44 min)
+- Pond Pi: 12:29 PM to 6:13 PM (5 h 44 min)
+- Weather station: 12:29 PM to 6:12 PM (5 h 43 min)
+- Ranch server: 6:12 PM to 6:12 PM (14 s)
+
+## Uptime
+
+| | 24 h | 7 days | 30 days |
+|---|---|---|---|
+| Ranch server | 100.00% | 99.83% | 96.77% |
+| Internet | – | – | – |
+| Archer router | – | – | – |
+| Weather station | 100.00% | 99.75% | 99.91% |
+| DW to ST radio, Double Wide end | – | – | – |
+| DW to ST radio, ST end | – | – | – |
+| Jasper B radio, ST end | – | – | – |
+| ST Cerbo GX | 100.00% | 99.50% | 99.50% |
+| Jasper B radio, Juniper Butte end | – | – | – |
+| Juniper Butte Cerbo GX | 100.00% | 60.23% | 57.06% |
+| PTZ camera | – | – | – |
+| Pond Pi | 0.00% | 1.40% | 2.88% |
+
+## Events, newest first
+
+- Mon Dec 7, 8:20 PM: The server's ranch address is 192.168.0.121
+- Mon Dec 7, 8:20 PM: Jasper B radio, Juniper Butte end moved from 192.168.0.142 to 192.168.0.208 (found by its MAC)
+- Mon Dec 7, 8:20 PM: DW to ST radio, ST end moved from 192.168.0.172 to 192.168.0.128 (found by its MAC)
+- Mon Dec 7, 8:20 PM: DW to ST radio, Double Wide end moved from 192.168.0.111 to 192.168.0.112 (found by its MAC)
+- Mon Dec 7, 8:20 PM: 192.168.0.111 answers, but it's another device (74:ca:60:de:01:18), not the DW to ST radio, Double Wide end: something else took its address
+- Mon Dec 7, 8:20 PM: History before the outage watch filled in from jasper-pond's reports, the solar dashboard's readings, the station's uploads, the server's boot log
+- Mon Dec 7, 8:20 PM: The outage watch started
+- Fri Dec 4, 5:03 PM: Server started at Fri Dec 4, 5:03 PM after being off 17 min: the power went out and it lost power before it could shut down
+- Fri Dec 4, 4:46 PM: jasper-pond: Couldn't reach the server for 24 min while it stayed on (the radio link or the server was down)
+- Fri Dec 4, 4:21 PM: Power back after 2 min
+- Fri Dec 4, 4:19 PM: Power out: the server went on the UPS battery
+- Fri Dec 4, 3:43 PM: jasper-pond: Inverter stopped answering: no reply on the RS-485 wires
+- Fri Dec 4, 2:43 PM: jasper-pond: Started up after being off about 26 days (power cut or unplugged)
+- Tue Nov 17, 4:47 PM: Power back after 2 s
+- Tue Nov 17, 4:47 PM: Power out: the server went on the UPS battery
+- Sat Nov 14, 5:51 PM: Server started at Sat Nov 14, 5:51 PM after being off 22 h 49 min: it was shut down
+- Sun Nov 8, 2:17 PM: jasper-pond: Couldn't reach the server for 26 days while it stayed on (the radio link or the server was down)
+- Sun Nov 8, 11:52 AM: Server started at Sun Nov 8, 11:52 AM after being off 3 min: it lost power or froze (its log just stops, with no shutdown)
+- Sun Nov 8, 11:47 AM: Server started at Sun Nov 8, 11:47 AM after being off 7 min: it was shut down
+- Sun Nov 8, 11:41 AM: jasper-pond: Couldn't reach the server for 13 min while it stayed on (the radio link or the server was down)
+- Fri Nov 6, 6:12 PM: Server started at Fri Nov 6, 6:12 PM after being off 14 s: it was shut down
+- Fri Nov 6, 12:29 PM: Server started at Fri Nov 6, 12:29 PM after being off 3 h 29 min: it lost power or froze (its log just stops, with no shutdown)
+- Fri Nov 6, 9:01 AM: jasper-pond: Couldn't reach the server for 9 h while it stayed on (the radio link or the server was down)
