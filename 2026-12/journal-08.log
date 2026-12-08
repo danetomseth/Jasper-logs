@@ -1,0 +1,8 @@
+# Tue Dec 8 2026, ranch time. Warnings and errors only; keys and logins taken out.
+00:20:30 jasper-trailcams: 768 listed, 9 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+00:20:36 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+00:20:43 jasper-trailcams: Stopped after 0 of 62: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Chow4zHEaaY5wA1h5QXrL'}
+00:20:45 jasper-trailcams: Failed: trailcam_antlers.py
+00:20:45 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+00:20:45 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+00:20:45 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
