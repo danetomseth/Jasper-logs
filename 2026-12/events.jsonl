@@ -22,3 +22,5 @@
 {"t": 1796736602, "iso": "2026-12-08T13:30:02Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1796739662, "iso": "2026-12-08T14:21:02Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1796743262, "iso": "2026-12-08T15:21:02Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1796746742, "iso": "2026-12-08T16:19:02Z", "kind": "address", "target": "jasper-b-jb", "text": "Jasper B radio, Juniper Butte end moved from 192.168.0.208 to 192.168.0.210 (found by its MAC)", "source": "watch"}
+{"t": 1796746862, "iso": "2026-12-08T16:21:02Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
