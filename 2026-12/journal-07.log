@@ -163,3 +163,50 @@
 20:20:54 init.scope: Stopping jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back...
 20:20:54 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
 20:20:54 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+20:20:55 init.scope: Stopped jasper-solar.service - Jasper solar dashboard on port 8081 (ranch network and Tailscale only).
+20:20:55 init.scope: Stopped jasper-weather.service - Jasper ranch weather on port 8082: takes the Double Wide station's uploads (ranch network and Tailscale only).
+20:20:55 init.scope: Stopping jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back...
+20:20:55 init.scope: Started jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down.
+20:20:55 init.scope: Stopped jasper-board.service - Jasper ranch board on port 8084: tasks, chat and calendar for the ranch, with Ranch AI (ranch network and Tailscale only).
+20:20:55 init.scope: Stopped jasper-ptz.service - Jasper Juniper Butte camera: fire watching, smoke check, live view and controls on port 8083 (ranch network and Tailscale only).
+20:20:55 init.scope: Stopped jasper-home.service - Jasper ranch server home page on port 80 (ranch network and Tailscale only).
+20:20:55 init.scope: Stopped jasper-viewer.service - Jasper trail cam viewer and map on port 8080 (ranch network and Tailscale only).
+20:20:55 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+20:20:55 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+20:20:58 jasper-ptz: Camera not answering: OnvifError: http://192.168.0.228:8080/onvif/device_service: nothing answered (ConnectionError)
+20:21:52 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 56569)
+20:21:52 jasper-home: Traceback (most recent call last):
+20:21:52 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 1 more time, until 8:21 PM)
+20:21:52 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 56574)
+20:21:52 jasper-home: Traceback (most recent call last):
+20:21:52 jasper-viewer: Exception occurred during processing of request from ('100.96.131.85', 56573)
+           (the same line 3 more times, until 8:21 PM)
+20:21:52 jasper-viewer: Traceback (most recent call last):
+           (the same line 2 more times, until 8:21 PM)
+20:21:52 jasper-viewer: Exception occurred during processing of request from ('100.96.131.85', 56572)
+20:21:52 jasper-viewer: Traceback (most recent call last):
+           (the same line 1 more time, until 8:21 PM)
+20:21:52 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 4 more times, until 8:21 PM)
+20:41:37 jasper-solar: Exception occurred during processing of request from ('100.96.131.85', 54876)
+20:41:37 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+20:41:37 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 54872)
+           (the same line 1 more time, until 8:41 PM)
+20:41:37 jasper-home: Traceback (most recent call last):
+           (the same line 1 more time, until 8:41 PM)
+20:41:37 jasper-solar: Traceback (most recent call last):
+20:41:37 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+20:41:37 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
+20:49:14 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 63611)
+20:49:14 jasper-solar: Exception occurred during processing of request from ('100.96.131.85', 63610)
+           (the same line 1 more time, until 8:49 PM)
+20:49:14 jasper-solar: Traceback (most recent call last):
+           (the same line 1 more time, until 8:49 PM)
+20:49:14 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+20:49:14 jasper-home: Traceback (most recent call last):
+20:49:14 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 1 more time, until 8:49 PM)
+21:20:23 jasper-trailcams: 720 listed, 30 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+21:20:29 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+21:20:39 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
