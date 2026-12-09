@@ -121,3 +121,24 @@
 18:20:18 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 18:20:18 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 18:20:18 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+18:45:28 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 51399)
+           (the same line 1 more time, until 6:45 PM)
+18:45:28 jasper-home: Traceback (most recent call last):
+           (the same line 1 more time, until 6:45 PM)
+18:45:28 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 1 more time, until 6:45 PM)
+18:45:28 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 51394)
+18:45:28 jasper-home: Traceback (most recent call last):
+18:45:28 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+18:45:51 jasper-home: Exception occurred during processing of request from ('100.96.131.85', 51401)
+           (the same line 2 more times, until 6:45 PM)
+18:45:51 jasper-home: Traceback (most recent call last):
+           (the same line 2 more times, until 6:45 PM)
+18:45:51 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 2 more times, until 6:45 PM)
+19:20:09 jasper-trailcams: 648 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+19:20:15 jasper-trailcams: Stopped after 0 of 64: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChqRy338aMUEDPdRZAvuQ'}
+19:20:18 jasper-trailcams: Failed: trailcam_antlers.py
+19:20:18 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+19:20:18 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+19:20:18 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
