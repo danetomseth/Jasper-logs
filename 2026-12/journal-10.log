@@ -1,0 +1,4 @@
+# Thu Dec 10 2026, ranch time. Warnings and errors only; keys and logins taken out.
+00:20:22 jasper-trailcams: 322 listed, 2 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+00:20:27 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+00:20:36 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
