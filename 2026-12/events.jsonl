@@ -115,3 +115,5 @@
 {"t": 1797031270, "iso": "2026-12-11T23:21:10Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1797034870, "iso": "2026-12-12T00:21:10Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1797038471, "iso": "2026-12-12T01:21:10Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1797042611, "iso": "2026-12-12T02:30:10Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1797045671, "iso": "2026-12-12T03:21:10Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
