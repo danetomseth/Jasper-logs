@@ -67,3 +67,11 @@
 10:20:17 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 10:20:17 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 10:20:17 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+11:00:53 jasper-firewatch: NWS: ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='api.weather.gov', port=443): Read timed out. (read timeout=30)"))
+11:20:14 jasper-trailcams: 316 listed, 8 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+11:20:20 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+11:20:28 jasper-trailcams: Stopped after 0 of 108: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChxNcYq7Qxu6mfDSHeSaa'}
+11:20:30 jasper-trailcams: Failed: trailcam_antlers.py
+11:20:30 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+11:20:30 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+11:20:30 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
