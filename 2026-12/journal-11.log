@@ -166,3 +166,4 @@
 23:20:19 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 23:20:19 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 23:20:19 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+23:30:53 jasper-firewatch: NWS: ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='api.weather.gov', port=443): Read timed out. (read timeout=30)"))
