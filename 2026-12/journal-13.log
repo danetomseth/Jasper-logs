@@ -121,3 +121,15 @@
 18:20:10 jasper-trailcams: 378 listed, 2 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
 18:20:15 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
 18:20:24 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+18:29:57 jasper-trailcams: Stopped after 0 of 193: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChzqB6ACohpwxouk4ucWG'}
+18:30:00 jasper-trailcams: Failed: trailcam_antlers.py
+18:30:00 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+18:30:00 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+18:30:00 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+19:20:16 jasper-trailcams: 434 listed, 14 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+19:20:21 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+19:20:29 jasper-trailcams: Stopped after 0 of 193: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Chzu2atZSjioxVePSL3Fu'}
+19:20:31 jasper-trailcams: Failed: trailcam_antlers.py
+19:20:31 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+19:20:31 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+19:20:31 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
