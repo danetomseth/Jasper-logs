@@ -177,3 +177,7 @@
 {"t": 1797257532, "iso": "2026-12-14T14:12:11Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running (was Running, offline)", "source": "watch"}
 {"t": 1797258072, "iso": "2026-12-14T14:21:11Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1797261672, "iso": "2026-12-14T15:21:11Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1797262932, "iso": "2026-12-14T15:42:11Z", "kind": "address", "target": "jasper-b-jb", "text": "192.168.0.102 answers, but it's another device (ac:a7:f1:bf:35:c6), not the Jasper B radio, Juniper Butte end: something else took its address", "source": "watch"}
+{"t": 1797263292, "iso": "2026-12-14T15:48:11Z", "kind": "address", "target": "jasper-b-jb", "text": "Jasper B radio, Juniper Butte end moved from 192.168.0.102 to 192.168.0.210 (found by its MAC)", "source": "watch"}
+{"t": 1797263292, "iso": "2026-12-14T15:48:11Z", "kind": "address", "target": "dw-st-st", "text": "DW to ST radio, ST end moved from 192.168.0.128 to 192.168.0.175 (found by its MAC)", "source": "watch"}
+{"t": 1797265272, "iso": "2026-12-14T16:21:11Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
