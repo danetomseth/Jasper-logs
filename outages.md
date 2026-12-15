@@ -1,13 +1,13 @@
 # Ranch outage log
 
-Written by the ranch server (outages/watch.py) at Mon Dec 14 2026, 10:21 PM PST. Times are ranch time (America/Los_Angeles). Outages shorter than 2 minutes are counted, not listed.
+Written by the ranch server (outages/watch.py) at Mon Dec 14 2026, 11:21 PM PST. Times are ranch time (America/Los_Angeles). Outages shorter than 2 minutes are counted, not listed.
 
 ## Now
 
 - Double Wide / Ranch server: answering, since Fri Dec 4, 5:03 PM, 192.168.0.121
-- Double Wide / Internet: answering, since Sat Dec 12, 3:55 AM, 38 ms, answered by Cloudflare
+- Double Wide / Internet: answering, since Sat Dec 12, 3:55 AM, 47 ms, answered by Cloudflare
 - Double Wide / Archer router: answering, since Mon Dec 7, 8:20 PM, 1 ms, 192.168.0.1
-- Double Wide / Weather station: answering, since Fri Dec 4, 5:06 PM, last upload 46 s ago
+- Double Wide / Weather station: answering, since Fri Dec 4, 5:06 PM, last upload 47 s ago
 - Double Wide / DW to ST radio, Double Wide end: answering, since Mon Dec 7, 8:20 PM, 1 ms, 192.168.0.112, answering at 192.168.0.112, not its usual 192.168.0.111 (found by its MAC); reserve 192.168.0.111 for it in the Archer
 - ST / DW to ST radio, ST end: DOWN, since Mon Dec 14, 4:45 PM, 192.168.0.175, no answer at 192.168.0.175; its MAC isn't on the network either
 - ST / Jasper B radio, ST end: DOWN, since Mon Dec 14, 4:45 PM, 192.168.0.155, no answer at 192.168.0.155; its MAC isn't on the network either
@@ -19,7 +19,7 @@ Written by the ranch server (outages/watch.py) at Mon Dec 14 2026, 10:21 PM PST.
 
 ## Outages, last 90 days
 
-### Fri Dec 4, 6:29 PM until now (10 days 3 h, still going)
+### Fri Dec 4, 6:29 PM until now (10 days 4 h, still going)
 
 Down: Internet, DW to ST radio, ST end, Jasper B radio, ST end, ST Cerbo GX, Jasper B radio, Juniper Butte end, Juniper Butte Cerbo GX and Pond Pi
 
@@ -36,7 +36,7 @@ Likely: Everything at ST and past it (Juniper Butte, Pond Conex) stopped answeri
 - ST Cerbo GX: 7:17 AM to 7:20 AM (3 min)
 - Juniper Butte Cerbo GX: 12:27 PM to 3:08 PM (2 h 41 min)
 - ST Cerbo GX: 1:14 PM to 1:18 PM (4 min)
-- Pond Pi: 8:20 PM still down (7 days 2 h)
+- Pond Pi: 8:20 PM still down (7 days 3 h)
 - Jasper B radio, Juniper Butte end: 10:13 PM to 10:14 PM (1 min)
 - Juniper Butte Cerbo GX: 10:13 PM to 10:14 PM (1 min)
 - Jasper B radio, Juniper Butte end: 12:05 AM to 12:06 AM (1 min)
@@ -100,11 +100,11 @@ Likely: Everything at ST and past it (Juniper Butte, Pond Conex) stopped answeri
 - ST Cerbo GX: 6:11 PM to 7:42 AM (13 h 31 min)
 - Jasper B radio, Juniper Butte end: 3:44 PM to 3:45 PM (1 min)
 - Juniper Butte Cerbo GX: 3:44 PM to 3:45 PM (1 min)
-- DW to ST radio, ST end: 4:45 PM still down (5 h 36 min)
-- Jasper B radio, ST end: 4:45 PM still down (5 h 36 min)
-- Jasper B radio, Juniper Butte end: 4:45 PM still down (5 h 36 min)
-- Juniper Butte Cerbo GX: 4:45 PM still down (5 h 36 min)
-- ST Cerbo GX: 4:45 PM still down (5 h 36 min)
+- DW to ST radio, ST end: 4:45 PM still down (6 h 36 min)
+- Jasper B radio, ST end: 4:45 PM still down (6 h 36 min)
+- Jasper B radio, Juniper Butte end: 4:45 PM still down (6 h 36 min)
+- Juniper Butte Cerbo GX: 4:45 PM still down (6 h 36 min)
+- ST Cerbo GX: 4:45 PM still down (6 h 36 min)
 
 ### Fri Dec 4, 4:21 PM to 5:12 PM (51 min)
 
@@ -168,16 +168,17 @@ Likely: The ranch server was off: it lost power or froze (its log just stops, wi
 | Archer router | 100.00% | 100.00% | 100.00% |
 | Weather station | 100.00% | 100.00% | 99.94% |
 | DW to ST radio, Double Wide end | 100.00% | 100.00% | 100.00% |
-| DW to ST radio, ST end | 37.29% | 88.56% | 88.70% |
-| Jasper B radio, ST end | 37.64% | 88.54% | 88.68% |
-| ST Cerbo GX | 37.71% | 88.62% | 92.76% |
-| Jasper B radio, Juniper Butte end | 37.22% | 87.12% | 87.26% |
-| Juniper Butte Cerbo GX | 37.64% | 87.47% | 55.52% |
+| DW to ST radio, ST end | 37.29% | 87.97% | 88.18% |
+| Jasper B radio, ST end | 37.64% | 87.95% | 88.16% |
+| ST Cerbo GX | 37.71% | 88.03% | 92.42% |
+| Jasper B radio, Juniper Butte end | 37.22% | 86.53% | 86.75% |
+| Juniper Butte Cerbo GX | 37.64% | 86.87% | 55.38% |
 | PTZ camera | – | – | – |
 | Pond Pi | 0.00% | 0.00% | 0.33% |
 
 ## Events, newest first
 
+- Mon Dec 14, 11:21 PM: Trail cam sync's run failed (exit-code, exit 1)
 - Mon Dec 14, 10:21 PM: Trail cam sync's run failed (exit-code, exit 1)
 - Mon Dec 14, 9:21 PM: Trail cam sync's run failed (exit-code, exit 1)
 - Mon Dec 14, 7:21 PM: Trail cam sync's run failed (exit-code, exit 1)
