@@ -218,3 +218,4 @@
 {"t": 1797353532, "iso": "2026-12-15T16:52:12Z", "kind": "address", "target": "st-cerbo", "text": "192.168.0.101 answers, but it's another device (ac:a7:f1:bf:30:0e), not the ST Cerbo GX: something else took its address", "source": "watch"}
 {"t": 1797355272, "iso": "2026-12-15T17:21:12Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1797358872, "iso": "2026-12-15T18:21:12Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1797362472, "iso": "2026-12-15T19:21:12Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
