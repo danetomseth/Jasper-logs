@@ -210,3 +210,10 @@
 {"t": 1797344472, "iso": "2026-12-15T14:21:12Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1797348072, "iso": "2026-12-15T15:21:12Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1797351552, "iso": "2026-12-15T16:19:12Z", "kind": "address", "target": "st-cerbo", "text": "192.168.0.101 answers, but it's another device (ac:a7:f1:bf:30:0e), not the ST Cerbo GX: something else took its address", "source": "watch"}
+{"t": 1797352272, "iso": "2026-12-15T16:31:12Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running, offline (was Running)", "source": "watch"}
+{"t": 1797352392, "iso": "2026-12-15T16:33:12Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running (was Running, offline)", "source": "watch"}
+{"t": 1797352512, "iso": "2026-12-15T16:35:12Z", "kind": "address", "target": "jasper-b-jb", "text": "Jasper B radio, Juniper Butte end moved from 192.168.0.210 to 192.168.0.101 (found by its MAC)", "source": "watch"}
+{"t": 1797352512, "iso": "2026-12-15T16:35:12Z", "kind": "address", "target": "st-cerbo", "text": "192.168.0.101 answers, but it's another device (58:04:4f:f8:9f:82), not the ST Cerbo GX: something else took its address", "source": "watch"}
+{"t": 1797353532, "iso": "2026-12-15T16:52:12Z", "kind": "address", "target": "jasper-b-jb", "text": "192.168.0.101 answers, but it's another device (ac:a7:f1:bf:30:0e), not the Jasper B radio, Juniper Butte end: something else took its address", "source": "watch"}
+{"t": 1797353532, "iso": "2026-12-15T16:52:12Z", "kind": "address", "target": "st-cerbo", "text": "192.168.0.101 answers, but it's another device (ac:a7:f1:bf:30:0e), not the ST Cerbo GX: something else took its address", "source": "watch"}
+{"t": 1797355272, "iso": "2026-12-15T17:21:12Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
