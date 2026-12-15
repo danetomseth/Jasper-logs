@@ -6,3 +6,7 @@
 00:20:35 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 00:20:35 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 00:20:35 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+00:25:29 jasper-firewatch: OEM: RuntimeError('200 \'{"error":{"code":429,"message":"Unable to perform query. Too many requests.","details":["API calls quota exceeded (7409 \'')
+01:20:10 jasper-trailcams: 370 listed, 3 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+01:20:15 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+01:20:24 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
