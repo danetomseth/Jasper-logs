@@ -234,3 +234,6 @@
 {"t": 1797423673, "iso": "2026-12-16T12:21:12Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1797427273, "iso": "2026-12-16T13:21:12Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1797448873, "iso": "2026-12-16T19:21:13Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1797454513, "iso": "2026-12-16T20:55:13Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running, offline (was Running)", "source": "watch"}
+{"t": 1797454633, "iso": "2026-12-16T20:57:13Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running (was Running, offline)", "source": "watch"}
+{"t": 1797456073, "iso": "2026-12-16T21:21:13Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
