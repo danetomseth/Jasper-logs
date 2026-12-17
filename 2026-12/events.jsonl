@@ -250,3 +250,7 @@
 {"t": 1797522637, "iso": "2026-12-17T15:50:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running (was Running, offline)", "source": "watch"}
 {"t": 1797538417, "iso": "2026-12-17T20:13:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running, offline (was Running)", "source": "watch"}
 {"t": 1797538537, "iso": "2026-12-17T20:15:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running (was Running, offline)", "source": "watch"}
+{"t": 1797546577, "iso": "2026-12-17T22:29:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running, offline (was Running)", "source": "watch"}
+{"t": 1797546697, "iso": "2026-12-17T22:31:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running (was Running, offline)", "source": "watch"}
+{"t": 1797549458, "iso": "2026-12-17T23:17:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running, offline (was Running)", "source": "watch"}
+{"t": 1797549638, "iso": "2026-12-17T23:20:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running (was Running, offline)", "source": "watch"}
