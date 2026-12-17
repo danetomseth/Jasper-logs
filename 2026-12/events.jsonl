@@ -248,3 +248,5 @@
 {"t": 1797521977, "iso": "2026-12-17T15:39:37Z", "kind": "address", "target": "st-cerbo", "text": "192.168.0.101 answers, but it's another device (58:04:4f:f8:9f:82), not the ST Cerbo GX: something else took its address", "source": "watch"}
 {"t": 1797522517, "iso": "2026-12-17T15:48:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running, offline (was Running)", "source": "watch"}
 {"t": 1797522637, "iso": "2026-12-17T15:50:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running (was Running, offline)", "source": "watch"}
+{"t": 1797538417, "iso": "2026-12-17T20:13:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running, offline (was Running)", "source": "watch"}
+{"t": 1797538537, "iso": "2026-12-17T20:15:37Z", "kind": "tailscale", "target": "server", "text": "Tailscale on the server: Running (was Running, offline)", "source": "watch"}
