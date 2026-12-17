@@ -133,3 +133,5 @@
 20:20:17 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 20:20:17 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 20:20:17 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+21:20:14 jasper-trailcams: 264 listed, 8 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+21:20:19 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
