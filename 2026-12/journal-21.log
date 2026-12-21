@@ -5,3 +5,11 @@
 00:20:14 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 00:20:14 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 00:20:14 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+00:35:59 kernel: usb 3-4: USB disconnect, device number 3
+00:36:00 kernel: hid-generic 0003:0764:0601.000B: hiddev0,hidraw8: USB HID v1.11 Device [CPS CP1500AVRLCD3] on usb-0000:0d:00.3-4/input0
+01:20:04 jasper-trailcams: 228 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+01:20:11 jasper-trailcams: Stopped after 0 of 215: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiEd7tmB3jEfVZG3FLdGV'}
+01:20:13 jasper-trailcams: Failed: trailcam_antlers.py
+01:20:13 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+01:20:13 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+01:20:13 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
