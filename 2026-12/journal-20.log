@@ -153,3 +153,15 @@
 22:20:13 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 22:20:13 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 22:20:13 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+22:24:19 nut-driver@ranch: ups_status_set: seems that UPS [ranch] is in OL+DISCHRG state now. Is it calibrating (perhaps you want to set 'onlinedischarge_calibration' option)? Note that some UPS models (e.g. CyberPower UT series) emit OL+DISCHRG when in fact offline/on-battery (perhaps you want to set 'onlinedischarge' option).
+           (the same line 2 more times, until 10:27 PM)
+23:20:06 jasper-trailcams: 228 listed, 1 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+23:20:11 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+23:20:18 jasper-trailcams: Stopped after 0 of 215: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiETygfPHgJ99pFELQfii'}
+23:20:20 jasper-trailcams: Failed: trailcam_antlers.py
+23:20:20 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+23:20:20 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+23:20:20 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+23:20:27 kernel: usb 3-4: USB disconnect, device number 2
+23:20:27 kernel: hid-generic 0003:0764:0601.000A: hiddev0,hidraw8: USB HID v1.11 Device [CPS CP1500AVRLCD3] on usb-0000:0d:00.3-4/input0
+23:20:31 nut-driver@ranch: ups_status_set: seems that UPS [ranch] is in OL+DISCHRG state now. Is it calibrating (perhaps you want to set 'onlinedischarge_calibration' option)? Note that some UPS models (e.g. CyberPower UT series) emit OL+DISCHRG when in fact offline/on-battery (perhaps you want to set 'onlinedischarge' option).
