@@ -125,3 +125,16 @@
 18:20:13 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
 19:20:04 jasper-trailcams: 148 listed, 1 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
 19:20:11 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+19:29:54 jasper-trailcams: Stopped after 0 of 215: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiEAQdaCUGkxEuxTJPFPF'}
+19:29:56 jasper-trailcams: Failed: trailcam_antlers.py
+19:29:56 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+19:29:56 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+19:29:56 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+20:20:06 jasper-trailcams: 156 listed, 2 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+20:20:12 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+20:20:15 nut-driver@ranch: ups_status_set: seems that UPS [ranch] is in OL+DISCHRG state now. Is it calibrating (perhaps you want to set 'onlinedischarge_calibration' option)? Note that some UPS models (e.g. CyberPower UT series) emit OL+DISCHRG when in fact offline/on-battery (perhaps you want to set 'onlinedischarge' option).
+20:20:19 jasper-trailcams: Stopped after 0 of 215: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiEEFd4QJ1ZtpYikG8eiC'}
+20:20:21 jasper-trailcams: Failed: trailcam_antlers.py
+20:20:21 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+20:20:21 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+20:20:21 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
