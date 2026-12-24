@@ -274,3 +274,4 @@
 {"t": 1798054061, "iso": "2026-12-23T19:27:40Z", "kind": "address", "target": "dw-st-st", "text": "192.168.0.100 answers, but it's another device (74:ca:60:de:01:18), not the DW to ST radio, ST end: something else took its address", "source": "watch"}
 {"t": 1798054721, "iso": "2026-12-23T19:38:40Z", "kind": "address", "target": "dw-st-st", "text": "DW to ST radio, ST end moved from 192.168.0.100 to 192.168.0.253 (found by its MAC)", "source": "watch"}
 {"t": 1798054781, "iso": "2026-12-23T19:39:40Z", "kind": "address", "target": "dw-st-st", "text": "DW to ST radio, ST end moved from 192.168.0.253 to 192.168.0.175 (found by its MAC)", "source": "watch"}
+{"t": 1798075841, "iso": "2026-12-24T01:30:40Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
