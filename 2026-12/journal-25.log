@@ -29,3 +29,11 @@
 04:20:17 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 04:20:17 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 04:20:17 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+04:43:27 kernel: r8169 0000:04:00.0 eno1: Link is Down
+04:44:39 kernel: r8169 0000:04:00.0 eno1: Link is Up - 1Gbps/Full - flow control rx/tx
+05:20:08 jasper-trailcams: 164 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+05:20:15 jasper-trailcams: Stopped after 0 of 227: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiNWfMLfYBQK98QUhkwRF'}
+05:20:18 jasper-trailcams: Failed: trailcam_antlers.py
+05:20:18 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+05:20:18 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+05:20:18 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
