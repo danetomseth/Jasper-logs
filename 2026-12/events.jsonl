@@ -289,3 +289,4 @@
 {"t": 1798202702, "iso": "2026-12-25T12:45:02Z", "kind": "server-link", "target": "server", "text": "The server's network cable (eno1) has a link again", "source": "watch"}
 {"t": 1798202702, "iso": "2026-12-25T12:45:02Z", "kind": "server-address", "target": "server", "text": "The server's ranch address is 192.168.0.121", "source": "watch"}
 {"t": 1798204862, "iso": "2026-12-25T13:21:02Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1798208462, "iso": "2026-12-25T14:21:02Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
