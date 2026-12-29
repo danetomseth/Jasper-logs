@@ -403,3 +403,7 @@
 {"t": 1798575665, "iso": "2026-12-29T20:21:04Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1798579265, "iso": "2026-12-29T21:21:04Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1798582865, "iso": "2026-12-29T22:21:04Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1798583197, "iso": "2026-12-29T22:26:37Z", "kind": "pi", "target": "pond-pi", "text": "jasper-pond: Couldn't reach the server for 17 min while it stayed on (the radio link or the server was down)", "source": "pis"}
+{"t": 1798584110, "iso": "2026-12-29T22:41:50Z", "kind": "pi", "target": "pond-pi", "text": "jasper-pond: Started up after being off about 13 min (power cut or unplugged)", "source": "pis"}
+{"t": 1798585114, "iso": "2026-12-29T22:58:33Z", "kind": "pi", "target": "pond-pi", "text": "jasper-pond: Started up after being off about 7 min (power cut or unplugged)", "source": "pis"}
+{"t": 1798586465, "iso": "2026-12-29T23:21:04Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
