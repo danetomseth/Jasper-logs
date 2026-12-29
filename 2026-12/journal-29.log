@@ -71,3 +71,14 @@
 11:20:09 jasper-trailcams: 100 listed, 1 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
 11:20:14 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
 11:20:23 jasper-trailcams: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+11:29:58 jasper-trailcams: Stopped after 0 of 231: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiWa6EUzEKDhLgcs1xTiu'}
+11:30:01 jasper-trailcams: Failed: trailcam_antlers.py
+11:30:01 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+11:30:01 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+11:30:01 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+12:20:07 jasper-trailcams: 100 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+12:20:14 jasper-trailcams: Stopped after 0 of 231: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiWdvXqTqo3Qt7nySTDR4'}
+12:20:16 jasper-trailcams: Failed: trailcam_antlers.py
+12:20:16 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+12:20:16 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+12:20:16 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
