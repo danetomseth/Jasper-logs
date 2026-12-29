@@ -401,3 +401,4 @@
 {"t": 1798574465, "iso": "2026-12-29T20:01:04Z", "kind": "address", "target": "pond-pi", "text": "Pond Pi is back at its usual address, 192.168.0.106", "source": "watch"}
 {"t": 1798574645, "iso": "2026-12-29T20:04:04Z", "kind": "address", "target": "jasper-b-jb", "text": "Jasper B radio, Juniper Butte end moved from 192.168.0.101 to 192.168.0.104 (found by its MAC)", "source": "watch"}
 {"t": 1798575665, "iso": "2026-12-29T20:21:04Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
+{"t": 1798579265, "iso": "2026-12-29T21:21:04Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
