@@ -88,3 +88,36 @@
 13:20:17 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 13:20:17 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 13:20:17 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+13:27:50 jasper-solar: Exception occurred during processing of request from ('100.101.221.44', 59566)
+13:27:50 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+13:27:50 jasper-home: Exception occurred during processing of request from ('100.101.221.44', 59576)
+13:27:50 jasper-home: Traceback (most recent call last):
+13:27:50 jasper-ptz: ConnectionResetError: [Errno 104] Connection reset by peer
+13:27:50 jasper-ptz: Exception occurred during processing of request from ('100.101.221.44', 59577)
+13:27:50 jasper-ptz: Traceback (most recent call last):
+13:27:50 jasper-solar: Traceback (most recent call last):
+13:27:50 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
+13:27:50 jasper-viewer: Exception occurred during processing of request from ('100.101.221.44', 59572)
+13:27:50 jasper-viewer: Traceback (most recent call last):
+13:27:50 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+13:27:50 jasper-viewer: Exception occurred during processing of request from ('100.101.221.44', 59574)
+13:27:50 jasper-home: Exception occurred during processing of request from ('100.101.221.44', 59570)
+           (the same line 1 more time, until 1:27 PM)
+13:27:50 jasper-viewer: Traceback (most recent call last):
+13:27:50 jasper-home: Traceback (most recent call last):
+           (the same line 1 more time, until 1:27 PM)
+13:27:50 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+13:27:50 jasper-viewer: Exception occurred during processing of request from ('100.101.221.44', 59575)
+13:27:50 jasper-viewer: Traceback (most recent call last):
+13:27:50 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+           (the same line 1 more time, until 1:27 PM)
+13:27:50 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+13:27:50 jasper-viewer: Exception occurred during processing of request from ('100.101.221.44', 59573)
+13:27:50 jasper-viewer: Traceback (most recent call last):
+13:27:50 jasper-viewer: ConnectionResetError: [Errno 104] Connection reset by peer
+14:20:08 jasper-trailcams: 100 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+14:20:15 jasper-trailcams: Stopped after 0 of 231: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiWo5Mty5JaK3x4qZw4Pd'}
+14:20:18 jasper-trailcams: Failed: trailcam_antlers.py
+14:20:18 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+14:20:18 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+14:20:18 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
