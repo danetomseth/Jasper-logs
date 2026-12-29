@@ -1,13 +1,13 @@
 # Ranch outage log
 
-Written by the ranch server (outages/watch.py) at Tue Dec 29 2026, 8:22 AM PST. Times are ranch time (America/Los_Angeles). Outages shorter than 2 minutes are counted, not listed.
+Written by the ranch server (outages/watch.py) at Tue Dec 29 2026, 9:22 AM PST. Times are ranch time (America/Los_Angeles). Outages shorter than 2 minutes are counted, not listed.
 
 ## Now
 
 - Double Wide / Ranch server: answering, since Fri Dec 4, 5:03 PM, 192.168.0.121
-- Double Wide / Internet: answering, since Fri Dec 25, 4:45 AM, 24 ms, answered by Cloudflare
+- Double Wide / Internet: answering, since Fri Dec 25, 4:45 AM, 28 ms, answered by Cloudflare
 - Double Wide / Archer router: answering, since Fri Dec 25, 4:45 AM, 1 ms, 192.168.0.1
-- Double Wide / Weather station: answering, since Fri Dec 4, 5:06 PM, last upload 37 s ago
+- Double Wide / Weather station: answering, since Fri Dec 4, 5:06 PM, last upload 38 s ago
 - Double Wide / DW to ST radio, Double Wide end: answering, since Fri Dec 25, 4:45 AM, 1 ms, 192.168.0.112, answering at 192.168.0.112, not its usual 192.168.0.111 (found by its MAC); reserve 192.168.0.111 for it in the Archer
 - ST / DW to ST radio, ST end: DOWN, since Wed Dec 23, 12:11 PM, 192.168.0.175, no answer at 192.168.0.175; its MAC isn't on the network either
 - ST / Jasper B radio, ST end: DOWN, since Wed Dec 23, 12:11 PM, 192.168.0.155, no answer at 192.168.0.155; its MAC isn't on the network either
@@ -19,7 +19,7 @@ Written by the ranch server (outages/watch.py) at Tue Dec 29 2026, 8:22 AM PST. 
 
 ## Outages, last 90 days
 
-### Fri Dec 4, 6:29 PM until now (24 days 13 h, still going)
+### Fri Dec 4, 6:29 PM until now (24 days 14 h, still going)
 
 Down: Internet, Archer router, DW to ST radio, Double Wide end, DW to ST radio, ST end, Jasper B radio, ST end, ST Cerbo GX, Jasper B radio, Juniper Butte end, Juniper Butte Cerbo GX and Pond Pi
 
@@ -36,7 +36,7 @@ Likely: The server lost the ranch network: the Archer router was down, or the se
 - ST Cerbo GX: 7:17 AM to 7:20 AM (3 min)
 - Juniper Butte Cerbo GX: 12:27 PM to 3:08 PM (2 h 41 min)
 - ST Cerbo GX: 1:14 PM to 1:18 PM (4 min)
-- Pond Pi: 8:20 PM still down (21 days 12 h)
+- Pond Pi: 8:20 PM still down (21 days 13 h)
 - Jasper B radio, Juniper Butte end: 10:13 PM to 10:14 PM (1 min)
 - Juniper Butte Cerbo GX: 10:13 PM to 10:14 PM (1 min)
 - Jasper B radio, Juniper Butte end: 12:05 AM to 12:06 AM (1 min)
@@ -118,14 +118,14 @@ Likely: The server lost the ranch network: the Archer router was down, or the se
 - Juniper Butte Cerbo GX: 8:54 AM to 7:39 AM (46 h 45 min)
 - Internet: 3:39 AM to 3:40 AM (1 min)
 - Jasper B radio, ST end: 7:40 AM to 8:13 AM (24 h 33 min)
-- Jasper B radio, Juniper Butte end: 7:40 AM still down (12 days)
+- Jasper B radio, Juniper Butte end: 7:40 AM still down (12 days 1 h)
 - Juniper Butte Cerbo GX: 7:40 AM to 8:13 AM (24 h 33 min)
 - Internet: 3:24 AM to 3:25 AM (1 min)
 - Jasper B radio, ST end: 8:14 AM to 8:16 AM (2 min)
 - Juniper Butte Cerbo GX: 8:14 AM to 8:17 AM (3 min)
 - DW to ST radio, ST end: 8:18 AM to 8:25 AM (4 days)
 - Jasper B radio, ST end: 8:18 AM to 8:25 AM (4 days)
-- Juniper Butte Cerbo GX: 8:18 AM still down (11 days)
+- Juniper Butte Cerbo GX: 8:18 AM still down (11 days 1 h)
 - Internet: 2:49 AM to 2:50 AM (1 min)
 - Internet: 3:22 AM to 3:23 AM (1 min)
 - Internet: 3:51 AM to 3:52 AM (1 min)
@@ -146,12 +146,12 @@ Likely: The server lost the ranch network: the Archer router was down, or the se
 - Jasper B radio, ST end: 11:51 AM to 11:53 AM (2 min)
 - DW to ST radio, ST end: 11:54 AM to 12:10 PM (16 min)
 - Jasper B radio, ST end: 11:54 AM to 12:10 PM (16 min)
-- DW to ST radio, ST end: 12:11 PM still down (5 days 20 h)
-- Jasper B radio, ST end: 12:11 PM still down (5 days 20 h)
+- DW to ST radio, ST end: 12:11 PM still down (5 days 21 h)
+- Jasper B radio, ST end: 12:11 PM still down (5 days 21 h)
 - DW to ST radio, Double Wide end: 4:44 AM to 4:45 AM (1 min)
 - Internet: 4:44 AM to 4:45 AM (1 min)
 - Archer router: 4:44 AM to 4:45 AM (1 min)
-- ST Cerbo GX: 8:04 AM still down (18 min)
+- ST Cerbo GX: 8:04 AM still down (1 h 18 min)
 
 ### Fri Dec 4, 4:21 PM to 5:12 PM (51 min)
 
@@ -215,16 +215,17 @@ Likely: The ranch server was off: it lost power or froze (its log just stops, wi
 | Archer router | 100.00% | 99.99% | 100.00% |
 | Weather station | 100.00% | 100.00% | 99.94% |
 | DW to ST radio, Double Wide end | 100.00% | 99.99% | 100.00% |
-| DW to ST radio, ST end | 0.00% | 0.13% | 29.29% |
-| Jasper B radio, ST end | 0.00% | 0.16% | 29.31% |
-| ST Cerbo GX | 0.07% | 0.01% | 40.76% |
-| Jasper B radio, Juniper Butte end | 0.00% | 0.00% | 28.76% |
+| DW to ST radio, ST end | 0.00% | 0.12% | 29.24% |
+| Jasper B radio, ST end | 0.00% | 0.15% | 29.25% |
+| ST Cerbo GX | 0.07% | 0.01% | 40.69% |
+| Jasper B radio, Juniper Butte end | 0.00% | 0.00% | 28.70% |
 | Juniper Butte Cerbo GX | 0.00% | 0.00% | 34.76% |
 | PTZ camera | – | – | – |
 | Pond Pi | 0.00% | 0.00% | 0.33% |
 
 ## Events, newest first
 
+- Tue Dec 29, 9:21 AM: Trail cam sync's run failed (exit-code, exit 1)
 - Tue Dec 29, 8:21 AM: Trail cam sync's run failed (exit-code, exit 1)
 - Tue Dec 29, 8:03 AM: 192.168.0.101 answers, but it's another device (c0:61:9a:bb:d3:e1), not the Jasper B radio, Juniper Butte end: something else took its address
 - Tue Dec 29, 7:21 AM: Trail cam sync's run failed (exit-code, exit 1)
@@ -624,4 +625,3 @@ Likely: The ranch server was off: it lost power or froze (its log just stops, wi
 - Sun Nov 8, 11:47 AM: Server started at Sun Nov 8, 11:47 AM after being off 7 min: it was shut down
 - Sun Nov 8, 11:41 AM: jasper-pond: Couldn't reach the server for 13 min while it stayed on (the radio link or the server was down)
 - Fri Nov 6, 6:12 PM: Server started at Fri Nov 6, 6:12 PM after being off 14 s: it was shut down
-- Fri Nov 6, 12:29 PM: Server started at Fri Nov 6, 12:29 PM after being off 3 h 29 min: it lost power or froze (its log just stops, with no shutdown)
