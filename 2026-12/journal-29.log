@@ -47,3 +47,12 @@
 07:20:16 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 07:20:16 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 07:20:16 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+07:27:21 jasper-home: Exception occurred during processing of request from ('192.168.0.53', 64480)
+07:27:21 jasper-home: Traceback (most recent call last):
+07:27:21 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+08:20:08 jasper-trailcams: 98 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+08:20:15 jasper-trailcams: Stopped after 0 of 230: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiWKd5tBrVpLfFfR1ATgw'}
+08:20:17 jasper-trailcams: Failed: trailcam_antlers.py
+08:20:17 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+08:20:17 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+08:20:17 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
