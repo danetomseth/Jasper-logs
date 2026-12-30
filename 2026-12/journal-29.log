@@ -198,3 +198,27 @@
 23:20:29 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 23:20:29 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 23:20:29 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+23:27:54 jasper-solar: Exception occurred during processing of request from ('100.89.105.44', 63956)
+23:27:54 jasper-home: Exception occurred during processing of request from ('100.89.105.44', 63943)
+23:27:54 jasper-solar: Traceback (most recent call last):
+23:27:54 jasper-home: Traceback (most recent call last):
+23:27:54 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
+23:27:54 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+23:29:38 jasper-home: Exception occurred during processing of request from ('192.168.0.53', 58266)
+23:29:38 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+23:29:38 jasper-home: Traceback (most recent call last):
+23:29:38 jasper-home: Exception occurred during processing of request from ('192.168.0.53', 58283)
+23:29:38 jasper-home: Traceback (most recent call last):
+23:29:38 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+23:29:38 jasper-solar: Exception occurred during processing of request from ('192.168.0.53', 58284)
+23:29:38 jasper-solar: Traceback (most recent call last):
+23:29:38 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
+23:29:38 jasper-solar: Exception occurred during processing of request from ('192.168.0.53', 58282)
+23:29:38 jasper-solar: Traceback (most recent call last):
+23:29:38 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
+23:56:32 jasper-home: Exception occurred during processing of request from ('192.168.0.53', 58510)
+23:56:32 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
+23:56:32 jasper-solar: Exception occurred during processing of request from ('192.168.0.53', 58509)
+23:56:32 jasper-solar: Traceback (most recent call last):
+23:56:32 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+23:56:32 jasper-home: Traceback (most recent call last):
