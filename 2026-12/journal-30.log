@@ -136,3 +136,57 @@
 14:20:20 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
 14:20:20 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
 14:20:20 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
+14:46:36 init.scope: Stopping jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back...
+14:46:36 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+14:46:36 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+14:46:37 init.scope: Stopped jasper-weather.service - Jasper ranch weather on port 8082: takes the Double Wide station's uploads (ranch network and Tailscale only).
+14:46:37 init.scope: Stopped jasper-solar.service - Jasper solar dashboard on port 8081 (ranch network and Tailscale only).
+14:46:37 init.scope: Stopped jasper-viewer.service - Jasper trail cam viewer and map on port 8080 (ranch network and Tailscale only).
+14:46:37 init.scope: Stopped jasper-ptz.service - Jasper Juniper Butte camera: fire watching, smoke check, live view and controls on port 8083 (ranch network and Tailscale only).
+14:46:37 init.scope: Stopped jasper-home.service - Jasper ranch server home page on port 80 (ranch network and Tailscale only).
+14:46:37 init.scope: Stopping jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down...
+14:46:37 init.scope: Stopping jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back...
+14:46:37 init.scope: Stopped jasper-board.service - Jasper ranch board on port 8084: tasks, chat and calendar for the ranch, with Ranch AI (ranch network and Tailscale only).
+14:46:37 init.scope: Stopped jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down.
+14:46:37 init.scope: Started jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down.
+14:46:37 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+14:46:37 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+14:46:39 init.scope: Stopped jasper-firewatch.timer - Fire watch every 5 minutes.
+14:46:39 init.scope: Stopped jasper-trailcams.timer - Trail cams every hour.
+14:46:39 init.scope: Stopping jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down...
+14:46:39 init.scope: Stopping jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back...
+14:46:39 init.scope: Stopped jasper-solar.service - Jasper solar dashboard on port 8081 (ranch network and Tailscale only).
+14:46:39 init.scope: Stopped jasper-viewer.service - Jasper trail cam viewer and map on port 8080 (ranch network and Tailscale only).
+14:46:39 init.scope: Stopped jasper-weather.service - Jasper ranch weather on port 8082: takes the Double Wide station's uploads (ranch network and Tailscale only).
+14:46:39 init.scope: Stopped jasper-home.service - Jasper ranch server home page on port 80 (ranch network and Tailscale only).
+14:46:39 init.scope: Stopped jasper-ptz.service - Jasper Juniper Butte camera: fire watching, smoke check, live view and controls on port 8083 (ranch network and Tailscale only).
+14:46:39 init.scope: Stopped jasper-board.service - Jasper ranch board on port 8084: tasks, chat and calendar for the ranch, with Ranch AI (ranch network and Tailscale only).
+14:46:39 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+14:46:39 nut-server: mainloop: Interrupted system call
+14:46:48 init.scope: Stopped jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down.
+14:47:12 kernel: NMI watchdog: Enabled. Permanently consumes one hw-PMU counter.
+14:47:12 kernel: thermal_sys: Registered thermal governor 'fair_share'
+14:47:12 kernel: thermal_sys: Registered thermal governor 'bang_bang'
+14:47:12 kernel: thermal_sys: Registered thermal governor 'step_wise'
+14:47:12 kernel: thermal_sys: Registered thermal governor 'user_space'
+14:47:12 kernel: thermal_sys: Registered thermal governor 'power_allocator'
+14:47:13 kernel: hid-generic 0003:0764:0601.0001: hiddev0,hidraw0: USB HID v1.11 Device [CPS CP1500AVRLCD3] on usb-0000:0d:00.3-4/input0
+14:47:13 kernel: hid-generic 0003:413C:301A.0002: input,hidraw1: USB HID v1.11 Mouse [PixArt Dell MS116 USB Optical Mouse] on usb-0000:02:00.0-2/input0
+14:47:13 kernel: MCE: In-kernel MCE decoding enabled.
+14:47:13 kernel: hid-generic 0003:046D:C539.0003: input,hidraw2: USB HID v1.11 Keyboard [Logitech USB Receiver] on usb-0000:02:00.0-6/input0
+14:47:13 kernel: hid-generic 0003:046D:C539.0004: input,hiddev1,hidraw3: USB HID v1.11 Mouse [Logitech USB Receiver] on usb-0000:02:00.0-6/input1
+14:47:13 kernel: hid-generic 0003:046D:C539.0005: hiddev2,hidraw4: USB HID v1.11 Device [Logitech USB Receiver] on usb-0000:02:00.0-6/input2
+14:47:14 kernel: hid-generic 0003:187C:0550.0008: hiddev3,hidraw5: USB HID v1.11 Device [Alienware AW-ELC] on usb-0000:02:00.0-10/input0
+14:47:14 kernel: r8169 0000:04:00.0 eno1: Link is Down
+14:47:15 kernel: hid-generic 0003:046D:407F.0009: input,hidraw8: USB HID v1.11 Keyboard [Logitech Wireless Mouse PID:407f] on usb-0000:02:00.0-6/input2:1
+14:47:15 nut-server: Running as foreground process, not saving a PID file
+14:47:17 kernel: r8169 0000:04:00.0 eno1: Link is Up - 1Gbps/Full - flow control rx/tx
+14:47:21 init.scope: Started jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down.
+14:47:21 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
+14:47:24 jasper-ptz: Camera not answering: OnvifError: http://192.168.0.228:8080/onvif/device_service: nothing answered (ConnectionError)
+15:20:12 jasper-trailcams: 98 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+15:20:20 jasper-trailcams: Stopped after 0 of 232: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiYmU2vsUWvJbPabvGesV'}
+15:20:22 jasper-trailcams: Failed: trailcam_antlers.py
+15:20:22 init.scope: jasper-trailcams.service: Main process exited, code=exited, status=1/FAILURE
+15:20:22 init.scope: jasper-trailcams.service: Failed with result 'exit-code'.
+15:20:22 init.scope: Failed to start jasper-trailcams.service - Jasper trail cams: CAMP sync, labels, rack model, antler check, map.
