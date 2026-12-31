@@ -130,3 +130,7 @@
 14:13:58 init.scope: Stopped jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
 14:13:58 init.scope: Started jasper-ups.service - Jasper UPS watch: app alerts when the ranch server goes on battery, shuts down for it, or is back.
 14:14:01 jasper-ptz: Camera not answering: OnvifError: http://192.168.0.228:8080/onvif/device_service: nothing answered (ConnectionError)
+14:15:31 init.scope: Stopping jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down...
+14:15:31 init.scope: Stopped jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down.
+14:15:31 init.scope: Started jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down.
+14:20:12 jasper-trailcams: 248 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
