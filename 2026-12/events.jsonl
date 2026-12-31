@@ -429,3 +429,4 @@
 {"t": 1798651272, "iso": "2026-12-30T17:21:11Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1798659012, "iso": "2026-12-30T19:30:11Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}
 {"t": 1798670831, "iso": "2026-12-30T22:47:11Z", "kind": "boot", "target": "server", "text": "Server started at Wed Dec 30, 2:47 PM after being off 33 s: it was shut down", "source": "watch"}
+{"t": 1798680083, "iso": "2026-12-31T01:21:23Z", "kind": "service", "target": null, "text": "Trail cam sync's run failed (exit-code, exit 1)", "source": "watch"}

@@ -1,21 +1,21 @@
 # Ranch outage log
 
-Written by the ranch server (outages/watch.py) at Wed Dec 30 2026, 4:24 PM PST. Times are ranch time (America/Los_Angeles). Outages shorter than 2 minutes are counted, not listed.
+Written by the ranch server (outages/watch.py) at Wed Dec 30 2026, 5:24 PM PST. Times are ranch time (America/Los_Angeles). Outages shorter than 2 minutes are counted, not listed.
 
 ## Now
 
 - Double Wide / Ranch server: answering, since Fri Dec 4, 5:03 PM, 192.168.0.121
-- Double Wide / Internet: answering, since Fri Dec 25, 4:45 AM, 56 ms, answered by Cloudflare
+- Double Wide / Internet: answering, since Fri Dec 25, 4:45 AM, 37 ms, answered by Cloudflare
 - Double Wide / Archer router: answering, since Fri Dec 25, 4:45 AM, 0 ms, 192.168.0.1
-- Double Wide / Weather station: answering, since Fri Dec 4, 5:06 PM, last upload 24 s ago
+- Double Wide / Weather station: answering, since Fri Dec 4, 5:06 PM, last upload 25 s ago
 - Double Wide / DW to ST radio, Double Wide end: answering, since Fri Dec 25, 4:45 AM, 1 ms, 192.168.0.112, answering at 192.168.0.112, not its usual 192.168.0.111 (found by its MAC); reserve 192.168.0.111 for it in the Archer
-- ST / DW to ST radio, ST end: answering, since Wed Dec 30, 8:45 AM, 3 ms, 192.168.0.108, answering at 192.168.0.108, not its usual 192.168.0.172 (found by its MAC); reserve 192.168.0.172 for it in the Archer
-- ST / Jasper B radio, ST end: answering, since Wed Dec 30, 8:38 AM, 3 ms, 192.168.0.155
-- ST / ST Cerbo GX: answering, since Wed Dec 30, 9:20 AM, 3 ms, 192.168.0.73
-- Juniper Butte / Jasper B radio, Juniper Butte end: answering, since Wed Dec 30, 8:45 AM, 4 ms, 192.168.0.102, answering at 192.168.0.102, not its usual 192.168.0.142 (found by its MAC); reserve 192.168.0.142 for it in the Archer
+- ST / DW to ST radio, ST end: answering, since Wed Dec 30, 8:45 AM, 2 ms, 192.168.0.108, answering at 192.168.0.108, not its usual 192.168.0.172 (found by its MAC); reserve 192.168.0.172 for it in the Archer
+- ST / Jasper B radio, ST end: answering, since Wed Dec 30, 8:38 AM, 4 ms, 192.168.0.155
+- ST / ST Cerbo GX: answering, since Wed Dec 30, 9:20 AM, 4 ms, 192.168.0.73
+- Juniper Butte / Jasper B radio, Juniper Butte end: answering, since Wed Dec 30, 8:45 AM, 6 ms, 192.168.0.102, answering at 192.168.0.102, not its usual 192.168.0.142 (found by its MAC); reserve 192.168.0.142 for it in the Archer
 - Juniper Butte / Juniper Butte Cerbo GX: answering, since Wed Dec 30, 8:38 AM, 6 ms, 192.168.0.125
 - Juniper Butte / PTZ camera: has never answered, 192.168.0.228, no answer at 192.168.0.228; its MAC isn't on the network either
-- Pond Conex / Pond Pi: answering, since Wed Dec 30, 12:05 PM, 10 ms, 192.168.0.106
+- Pond Conex / Pond Pi: answering, since Wed Dec 30, 12:05 PM, 11 ms, 192.168.0.106
 
 ## Outages, last 90 days
 
@@ -231,16 +231,17 @@ Short drops under 2 minutes: Pond Pi 1
 | Archer router | 100.00% | 99.99% | 100.00% |
 | Weather station | 100.00% | 100.00% | 99.94% |
 | DW to ST radio, Double Wide end | 100.00% | 99.99% | 100.00% |
-| DW to ST radio, ST end | 45.40% | 9.30% | 30.43% |
-| Jasper B radio, ST end | 45.89% | 9.20% | 30.41% |
-| ST Cerbo GX | 29.46% | 4.22% | 39.84% |
-| Jasper B radio, Juniper Butte end | 45.40% | 9.06% | 29.86% |
-| Juniper Butte Cerbo GX | 45.89% | 9.18% | 36.90% |
+| DW to ST radio, ST end | 45.40% | 9.89% | 30.56% |
+| Jasper B radio, ST end | 45.89% | 9.79% | 30.54% |
+| ST Cerbo GX | 33.62% | 4.81% | 39.93% |
+| Jasper B radio, Juniper Butte end | 45.40% | 9.65% | 29.98% |
+| Juniper Butte Cerbo GX | 45.89% | 9.77% | 37.04% |
 | PTZ camera | – | – | – |
-| Pond Pi | 45.75% | 8.90% | 2.40% |
+| Pond Pi | 45.75% | 9.50% | 2.54% |
 
 ## Events, newest first
 
+- Wed Dec 30, 5:21 PM: Trail cam sync's run failed (exit-code, exit 1)
 - Wed Dec 30, 2:47 PM: Server started at Wed Dec 30, 2:47 PM after being off 33 s: it was shut down
 - Wed Dec 30, 11:30 AM: Trail cam sync's run failed (exit-code, exit 1)
 - Wed Dec 30, 9:21 AM: Trail cam sync's run failed (exit-code, exit 1)
@@ -640,4 +641,3 @@ Short drops under 2 minutes: Pond Pi 1
 - Tue Dec 8, 2:30 PM: Trail cam sync's run failed (exit-code, exit 1)
 - Tue Dec 8, 1:21 PM: Trail cam sync's run failed (exit-code, exit 1)
 - Tue Dec 8, 12:21 PM: Trail cam sync's run failed (exit-code, exit 1)
-- Tue Dec 8, 11:21 AM: Trail cam sync's run failed (exit-code, exit 1)
