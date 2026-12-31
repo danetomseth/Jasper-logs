@@ -1,8 +1,8 @@
 {
- "generated_iso": "2026-12-31T11:24:23Z",
+ "generated_iso": "2026-12-31T12:24:23Z",
  "timezone": "America/Los_Angeles",
  "watching": true,
- "last_check": 1798716263.6612825,
+ "last_check": 1798719863.6817045,
  "lan_ip": "192.168.0.121",
  "boot": 1798670831.0,
  "targets": [
@@ -29,8 +29,8 @@
    "host": null,
    "about": "Starlink, out to Cloudflare and Google",
    "ip": null,
-   "ms": 32.0,
-   "checked": 1798716263.6612825,
+   "ms": 21.9,
+   "checked": 1798719863.6817045,
    "detail": "answered by Cloudflare",
    "moved": false,
    "since": 1798202702.1336863,
@@ -44,8 +44,8 @@
    "host": "192.168.0.1",
    "about": "The ranch network's router, and the server's way onto it",
    "ip": "192.168.0.1",
-   "ms": 0.6,
-   "checked": 1798716263.6612825,
+   "ms": 0.5,
+   "checked": 1798719863.6817045,
    "detail": null,
    "moved": false,
    "since": 1798202702.1336863,
@@ -60,8 +60,8 @@
    "about": "The Double Wide station's uploads to the server (weather.db)",
    "ip": null,
    "ms": null,
-   "checked": 1798716263.6612825,
-   "detail": "last upload 36 s ago",
+   "checked": 1798719863.6817045,
+   "detail": "last upload 38 s ago",
    "moved": false,
    "since": 1796432767.0,
    "state": "up"
@@ -75,7 +75,7 @@
    "about": "Beam Bridge 5 UR; its address isn't reserved, so it's found by its MAC",
    "ip": "192.168.0.112",
    "ms": 0.9,
-   "checked": 1798716263.6612825,
+   "checked": 1798719863.6817045,
    "detail": "answering at 192.168.0.112, not its usual 192.168.0.111 (found by its MAC); reserve 192.168.0.111 for it in the Archer",
    "moved": true,
    "since": 1798202702.1336863,
@@ -89,8 +89,8 @@
    "host": "192.168.0.172",
    "about": "Beam Bridge 5 UR on ST's PoE injector; found by its MAC",
    "ip": "192.168.0.108",
-   "ms": 3.2,
-   "checked": 1798716263.6612825,
+   "ms": 2.7,
+   "checked": 1798719863.6817045,
    "detail": "answering at 192.168.0.108, not its usual 192.168.0.172 (found by its MAC); reserve 192.168.0.172 for it in the Archer",
    "moved": true,
    "since": 1798649116.0968819,
@@ -104,8 +104,8 @@
    "host": "192.168.0.155",
    "about": "Beam Bridge 5 UR on ST's PoE injector, reserved at .155",
    "ip": "192.168.0.155",
-   "ms": 3.4,
-   "checked": 1798716263.6612825,
+   "ms": 2.7,
+   "checked": 1798719863.6817045,
    "detail": null,
    "moved": false,
    "since": 1798648696.09424,
@@ -119,8 +119,8 @@
    "host": "192.168.0.73",
    "about": "Powered straight from ST's 12 V battery (the Cerbo swapped in Dec 2026)",
    "ip": "192.168.0.73",
-   "ms": 3.1,
-   "checked": 1798716263.6612825,
+   "ms": 3.0,
+   "checked": 1798719863.6817045,
    "detail": null,
    "moved": false,
    "since": 1798651211.7085567,
@@ -134,8 +134,8 @@
    "host": "192.168.0.142",
    "about": "Beam Bridge 5 UR; found by its MAC",
    "ip": "192.168.0.102",
-   "ms": 8.5,
-   "checked": 1798716263.6612825,
+   "ms": 6.9,
+   "checked": 1798719863.6817045,
    "detail": "answering at 192.168.0.102, not its usual 192.168.0.142 (found by its MAC); reserve 192.168.0.142 for it in the Archer",
    "moved": true,
    "since": 1798649116.0968819,
@@ -149,8 +149,8 @@
    "host": "192.168.0.125",
    "about": "The repeater site's Victron system",
    "ip": "192.168.0.125",
-   "ms": 6.1,
-   "checked": 1798716263.6612825,
+   "ms": 6.9,
+   "checked": 1798719863.6817045,
    "detail": null,
    "moved": false,
    "since": 1798648696.09424,
@@ -165,7 +165,7 @@
    "about": "On Juniper Butte's solar battery",
    "ip": "192.168.0.228",
    "ms": null,
-   "checked": 1798716263.6612825,
+   "checked": 1798719863.6817045,
    "detail": "no answer at 192.168.0.228; its MAC isn't on the network either",
    "moved": false,
    "since": 1796703655.5839515,
@@ -179,8 +179,8 @@
    "host": "192.168.0.106",
    "about": "jasper-pond, the inverter's RS-485 bridge",
    "ip": "192.168.0.106",
-   "ms": 10.6,
-   "checked": 1798716263.6612825,
+   "ms": 13.0,
+   "checked": 1798719863.6817045,
    "detail": null,
    "moved": false,
    "since": 1798661111.761326,
@@ -214,29 +214,29 @@
    "30d": 100.0
   },
   "dw-st-st": {
-   "24h": 77.72,
-   "7d": 15.84,
-   "30d": 31.8
+   "24h": 81.88,
+   "7d": 16.44,
+   "30d": 31.92
   },
   "jasper-b": {
-   "24h": 78.2,
-   "7d": 15.75,
-   "30d": 31.78
+   "24h": 82.37,
+   "7d": 16.34,
+   "30d": 31.91
   },
   "st-cerbo": {
-   "24h": 75.29,
-   "7d": 10.77,
-   "30d": 40.84
+   "24h": 79.46,
+   "7d": 11.36,
+   "30d": 40.93
   },
   "jasper-b-jb": {
-   "24h": 77.72,
-   "7d": 15.61,
-   "30d": 31.24
+   "24h": 81.88,
+   "7d": 16.2,
+   "30d": 31.36
   },
   "jb-cerbo": {
-   "24h": 78.2,
-   "7d": 15.73,
-   "30d": 38.43
+   "24h": 82.37,
+   "7d": 16.32,
+   "30d": 38.57
   },
   "ptz": {
    "24h": null,
@@ -244,16 +244,16 @@
    "30d": null
   },
   "pond-pi": {
-   "24h": 78.13,
-   "7d": 15.45,
-   "30d": 3.93
+   "24h": 82.3,
+   "7d": 16.04,
+   "30d": 4.07
   }
  },
  "blips": {
   "pond-pi": 1
  },
  "offsite": {
-  "at": 1798712663.6403785,
+  "at": 1798716263.6612825,
   "ok": true,
   "remote": null,
   "error": null
