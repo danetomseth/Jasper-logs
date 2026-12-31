@@ -1,0 +1,77 @@
+{
+ "jasper-pond": {
+  "first_utc": "2026-11-06T02:45:05Z",
+  "ip": "192.168.0.106",
+  "report": {
+   "agent": "9834efbc2ed5",
+   "bridge": {
+    "listening": true,
+    "ms": 57,
+    "ok": true,
+    "port": 5020,
+    "value": 71
+   },
+   "clock_synced": true,
+   "cpu_temp": 25.9,
+   "disk": {
+    "device": "/dev/nvme0n1p2",
+    "free": 233833336832,
+    "kind": "NVMe",
+    "total": 251479166976
+   },
+   "gateway": "192.168.0.1",
+   "kernel": "6.18.50+rpt-rpi-2712",
+   "lan": [
+    {
+     "address": "192.168.0.106",
+     "interface": "eth0"
+    }
+   ],
+   "load": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "memory": {
+    "available": 7913504768,
+    "total": 8453963776
+   },
+   "model": "Raspberry Pi 5 Model B Rev 1.1",
+   "name": "jasper-pond",
+   "os": "Debian GNU/Linux 13 (trixie)",
+   "pings": [
+    {
+     "host": "192.168.0.1",
+     "loss": 33,
+     "ms": 8.4
+    }
+   ],
+   "role": "pond",
+   "routes_wanted": [],
+   "serial": {
+    "by_id": [
+     "usb-FTDI_FT232R_USB_UART_BH00347M-if00-port0"
+    ],
+    "ttys": [
+     "ttyUSB0"
+    ]
+   },
+   "services": [],
+   "site": "Pond Conex",
+   "tailscale": {
+    "ip": null,
+    "key_expiry": null,
+    "online": false,
+    "primary_routes": [],
+    "routes": [],
+    "server_online": null,
+    "state": "NeedsLogin"
+   },
+   "throttled": 0,
+   "time": 1798755319,
+   "uptime": 170207,
+   "wifi": null
+  },
+  "time_utc": "2026-12-31T22:15:20Z"
+ }
+}

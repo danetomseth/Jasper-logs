@@ -1,0 +1,2 @@
+{"t": 1794962860.2, "kind": "power_out", "charge": 100.0, "runtime": 5200.0, "watts": 99}
+{"t": 1794962862.2, "kind": "power_back", "seconds": 2, "charge": 100.0}

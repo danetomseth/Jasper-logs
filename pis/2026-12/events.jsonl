@@ -1,0 +1,11 @@
+{"pi": "jasper-pond", "t": 1796424207, "time_utc": "2026-12-04T22:43:26Z", "kind": "restart", "text": "Started up after being off about 26 days (power cut or unplugged)"}
+{"pi": "jasper-pond", "t": 1796427820, "time_utc": "2026-12-04T23:43:39Z", "kind": "bridge", "text": "Inverter stopped answering: no reply on the RS-485 wires"}
+{"pi": "jasper-pond", "t": 1796431612, "time_utc": "2026-12-05T00:46:51Z", "kind": "cut-off", "text": "Couldn't reach the server for 24 min while it stayed on (the radio link or the server was down)"}
+{"pi": "jasper-pond", "t": 1798499888, "time_utc": "2026-12-28T23:18:08Z", "kind": "cut-off", "text": "Couldn't reach the server for 20 h while it stayed on (the radio link or the server was down)"}
+{"pi": "jasper-pond", "t": 1798574334, "time_utc": "2026-12-29T19:58:54Z", "kind": "bridge", "text": "Inverter answering again"}
+{"pi": "jasper-pond", "t": 1798583197, "time_utc": "2026-12-29T22:26:37Z", "kind": "cut-off", "text": "Couldn't reach the server for 17 min while it stayed on (the radio link or the server was down)"}
+{"pi": "jasper-pond", "t": 1798584110, "time_utc": "2026-12-29T22:41:50Z", "kind": "restart", "text": "Started up after being off about 13 min (power cut or unplugged)"}
+{"pi": "jasper-pond", "t": 1798585114, "time_utc": "2026-12-29T22:58:33Z", "kind": "restart", "text": "Started up after being off about 7 min (power cut or unplugged)"}
+{"pi": "jasper-pond", "t": 1798587141, "time_utc": "2026-12-29T23:32:20Z", "kind": "bridge", "text": "Inverter stopped answering: no reply on the RS-485 wires"}
+{"pi": "jasper-pond", "t": 1798587260, "time_utc": "2026-12-29T23:34:19Z", "kind": "bridge", "text": "Inverter answering again"}
+{"pi": "jasper-pond", "t": 1798601978, "time_utc": "2026-12-30T03:39:37Z", "kind": "cut-off", "text": "Couldn't reach the server for 12 h while it stayed on (the radio link or the server was down)"}

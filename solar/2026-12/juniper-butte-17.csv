@@ -1,0 +1,2 @@
+time_utc,time_local,soc,solar_w,load_w,battery_w,battery_v,battery_a,ac_in_v,ac_load_w,ac_out_v,battery_temp_c,charge_state,inverter_state,load_today_kwh,solar_today_kwh,solar_v,alarms
+2026-12-17T15:39:37Z,2026-12-17 07:39:37,70,0,21,-21,12.9,-1.6,,0,,,Idle,,,,,
