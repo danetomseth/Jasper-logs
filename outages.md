@@ -1,21 +1,21 @@
 # Ranch outage log
 
-Written by the ranch server (outages/watch.py) at Thu Dec 31 2026, 1:24 AM PST. Times are ranch time (America/Los_Angeles). Outages shorter than 2 minutes are counted, not listed.
+Written by the ranch server (outages/watch.py) at Thu Dec 31 2026, 2:24 AM PST. Times are ranch time (America/Los_Angeles). Outages shorter than 2 minutes are counted, not listed.
 
 ## Now
 
 - Double Wide / Ranch server: answering, since Fri Dec 4, 5:03 PM, 192.168.0.121
-- Double Wide / Internet: answering, since Fri Dec 25, 4:45 AM, 21 ms, answered by Cloudflare
+- Double Wide / Internet: answering, since Fri Dec 25, 4:45 AM, 28 ms, answered by Cloudflare
 - Double Wide / Archer router: answering, since Fri Dec 25, 4:45 AM, 1 ms, 192.168.0.1
-- Double Wide / Weather station: answering, since Fri Dec 4, 5:06 PM, last upload 34 s ago
+- Double Wide / Weather station: answering, since Fri Dec 4, 5:06 PM, last upload 35 s ago
 - Double Wide / DW to ST radio, Double Wide end: answering, since Fri Dec 25, 4:45 AM, 1 ms, 192.168.0.112, answering at 192.168.0.112, not its usual 192.168.0.111 (found by its MAC); reserve 192.168.0.111 for it in the Archer
-- ST / DW to ST radio, ST end: answering, since Wed Dec 30, 8:45 AM, 4 ms, 192.168.0.108, answering at 192.168.0.108, not its usual 192.168.0.172 (found by its MAC); reserve 192.168.0.172 for it in the Archer
+- ST / DW to ST radio, ST end: answering, since Wed Dec 30, 8:45 AM, 3 ms, 192.168.0.108, answering at 192.168.0.108, not its usual 192.168.0.172 (found by its MAC); reserve 192.168.0.172 for it in the Archer
 - ST / Jasper B radio, ST end: answering, since Wed Dec 30, 8:38 AM, 4 ms, 192.168.0.155
 - ST / ST Cerbo GX: answering, since Wed Dec 30, 9:20 AM, 4 ms, 192.168.0.73
-- Juniper Butte / Jasper B radio, Juniper Butte end: answering, since Wed Dec 30, 8:45 AM, 5 ms, 192.168.0.102, answering at 192.168.0.102, not its usual 192.168.0.142 (found by its MAC); reserve 192.168.0.142 for it in the Archer
-- Juniper Butte / Juniper Butte Cerbo GX: answering, since Wed Dec 30, 8:38 AM, 5 ms, 192.168.0.125
+- Juniper Butte / Jasper B radio, Juniper Butte end: answering, since Wed Dec 30, 8:45 AM, 6 ms, 192.168.0.102, answering at 192.168.0.102, not its usual 192.168.0.142 (found by its MAC); reserve 192.168.0.142 for it in the Archer
+- Juniper Butte / Juniper Butte Cerbo GX: answering, since Wed Dec 30, 8:38 AM, 6 ms, 192.168.0.125
 - Juniper Butte / PTZ camera: has never answered, 192.168.0.228, no answer at 192.168.0.228; its MAC isn't on the network either
-- Pond Conex / Pond Pi: answering, since Wed Dec 30, 12:05 PM, 10 ms, 192.168.0.106
+- Pond Conex / Pond Pi: answering, since Wed Dec 30, 12:05 PM, 8 ms, 192.168.0.106
 
 ## Outages, last 90 days
 
@@ -231,13 +231,13 @@ Short drops under 2 minutes: Pond Pi 1
 | Archer router | 100.00% | 99.99% | 100.00% |
 | Weather station | 100.00% | 100.00% | 99.94% |
 | DW to ST radio, Double Wide end | 100.00% | 99.99% | 100.00% |
-| DW to ST radio, ST end | 69.38% | 14.65% | 31.55% |
-| Jasper B radio, ST end | 69.87% | 14.55% | 31.54% |
-| ST Cerbo GX | 66.96% | 9.58% | 40.66% |
-| Jasper B radio, Juniper Butte end | 69.38% | 14.42% | 30.99% |
-| Juniper Butte Cerbo GX | 69.87% | 14.54% | 38.15% |
+| DW to ST radio, ST end | 73.55% | 15.25% | 31.68% |
+| Jasper B radio, ST end | 74.04% | 15.15% | 31.66% |
+| ST Cerbo GX | 71.12% | 10.17% | 40.75% |
+| Jasper B radio, Juniper Butte end | 73.55% | 15.01% | 31.11% |
+| Juniper Butte Cerbo GX | 74.04% | 15.13% | 38.29% |
 | PTZ camera | – | – | – |
-| Pond Pi | 69.80% | 14.26% | 3.65% |
+| Pond Pi | 73.97% | 14.85% | 3.79% |
 
 ## Events, newest first
 
