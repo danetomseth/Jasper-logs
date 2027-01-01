@@ -158,3 +158,5 @@
 21:47:21 jasper-home: Traceback (most recent call last):
 21:47:21 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
 22:20:05 jasper-trailcams: 282 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 11:20 PM)
+23:20:24 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.

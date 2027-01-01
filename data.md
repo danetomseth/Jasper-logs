@@ -1,24 +1,24 @@
 # Ranch data
 
-Written by the ranch server at Thu Dec 31 2026, 11:15 PM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
+Written by the ranch server at Fri Jan 1 2027, 12:15 AM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
 
 ## solar
 
 Every reading from each solar station, about one a minute: `solar/YYYY-MM/<station>-DD.csv` (every value the gear gave). `solar/daily.csv`: a row a station a day (battery low/avg/high, solar and load kWh, kWh into and out of the battery, alarms).
 
-Covers: 2026-11-04 to 2026-12-31 (juniper-butte, pond, st).
+Covers: 2026-11-04 to 2027-01-01 (juniper-butte, pond, st).
 
 ## weather
 
 Every reading from the Double Wide weather station: `weather/YYYY-MM/DD.csv`. `weather/daily.csv`: high, low, humidity, wind, gusts, rain, pressure and how many readings were fire weather.
 
-Covers: 2026-11-05 to 2026-12-31.
+Covers: 2026-11-05 to 2027-01-01.
 
 ## pis
 
 Every report from each Pi (about one a minute): `pis/YYYY-MM/<pi>-DD.csv`; `pis/daily.csv` (restarts, quiet gaps, heat, ping, bridge); `pis/YYYY-MM/events.jsonl`; `pis/latest.json`. The server keeps only 30 days of these, so older ones are only here.
 
-Covers: 2026-12-04 to 2026-12-31 (jasper-pond).
+Covers: 2026-12-04 to 2027-01-01 (jasper-pond).
 
 ## ups
 
