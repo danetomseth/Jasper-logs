@@ -157,3 +157,4 @@
 21:47:21 jasper-solar: Traceback (most recent call last):
 21:47:21 jasper-home: Traceback (most recent call last):
 21:47:21 jasper-home: ConnectionResetError: [Errno 104] Connection reset by peer
+22:20:05 jasper-trailcams: 282 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
