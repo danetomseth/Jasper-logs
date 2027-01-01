@@ -1,0 +1,26 @@
+id,category,ip,mac_suffix,make,model,name,notes,site,source,status,target,connected_to,mac,station,pi,created,updated,updated_by
+dw-st-dw,radio,192.168.0.111,9f:62,TP-Link Omada,Beam Bridge 5 UR,"DW to ST radio, Double Wide end","Its address isn't reserved, so the outage watch finds it by its MAC.",dw,outages/targets.json,installed,dw-st-dw,,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+dw-st-st,radio,192.168.0.172,9f:60,TP-Link Omada,Beam Bridge 5 UR,"DW to ST radio, ST end",,st,outages/targets.json,installed,dw-st-st,st-poe,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+jasper-b,radio,192.168.0.155,,TP-Link Omada,Beam Bridge 5 UR,"Jasper B radio, ST end",Reserved at .155.,st,outages/targets.json,installed,jasper-b,st-poe,58:04:4f:f8:9f:4f,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+jasper-b-jb,radio,192.168.0.142,9f:82,TP-Link Omada,Beam Bridge 5 UR,"Jasper B radio, Juniper Butte end",,jb,outages/targets.json,installed,jasper-b-jb,jb-battery,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+jb-battery,battery,,,Rolls,12 V 300 Ah LiFePO4,Juniper Butte battery,The solar page uses 300 Ah (3.84 kWh); the JROP-03 schematic shows two 200 Ah. Needs confirming at the site (audit DATA-8).,jb,solar/stations.json,unverified,,,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+jb-cerbo,solar,192.168.0.125,,Victron,Cerbo GX,Juniper Butte Cerbo GX,"Modbus TCP on port 502, read-only use. Its address needs a reservation in the Archer.",jb,outages/targets.json,installed,jb-cerbo,jb-battery,c0:61:9a:bc:61:b8,juniper-butte,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+jb-inverter,power,,,Victron,Phoenix 12/1200,Juniper Butte inverter,,jb,solar/stations.json,installed,,jb-battery,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+jb-mppt,solar,,,Victron,SmartSolar 150/85,Juniper Butte solar charger,,jb,solar/stations.json,installed,,jb-battery,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+jb-repeater,radio,,,,,VHF repeater,Make and model not recorded yet.,jb,solar/stations.json,unverified,,jb-battery,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+jb-shunt,solar,,,Victron,SmartShunt,Juniper Butte battery monitor,,jb,solar/stations.json,installed,,jb-battery,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+pi-doublewide,computer,,,Raspberry Pi,,jasper-doublewide Pi,The backup way into the ranch network over Tailscale.,dw,pi/README.md,unverified,,ups,,,jasper-doublewide,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+pond-battery,battery,,,PowerMax,51.2 V 314 Ah,Pond battery,,pond,solar/stations.json,installed,,,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+pond-inverter,power,,,SunGoldPower,SPH8048P 8 kW 48 V split phase,Pond inverter,Read over RS-485 (SRNE map). Its battery % register isn't confirmed yet.,pond,solar/stations.json,installed,,pond-battery,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+pond-pi,computer,192.168.0.106,,Raspberry Pi,,Pond Pi,The inverter's RS-485 bridge on port 5020. Its address needs a reservation in the Archer.,pond,outages/targets.json,installed,pond-pi,pond-inverter,2c:cf:67:f4:11:de,pond,jasper-pond,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+ptz,camera,192.168.0.228,,,,PTZ camera,Reserved at .228.,jb,outages/targets.json,installed,ptz,jb-battery,00:1f:aa:03:4b:60,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+ranch-server,server,192.168.0.121,,Dell,"Alienware, RTX 3090",Ranch server,Ubuntu 24.04; runs every jasper service. Its address needs a reservation in the Archer.,dw,docs/repository-audit.md,installed,server,ups,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+router,network,192.168.0.1,,TP-Link,Archer,Archer router,,dw,outages/targets.json,installed,router,ups,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+st-battery,battery,,,,12 V 100 Ah LiFePO4,ST battery,,st,solar/stations.json,installed,,,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+st-cerbo,solar,192.168.0.73,,Victron,Cerbo GX,ST Cerbo GX,"Modbus TCP on port 502, read-only use. Swapped in Dec 2026.",st,outages/targets.json,installed,st-cerbo,st-battery,c0:61:9a:bb:d4:c1,st,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+st-mppt,solar,,,Victron,SmartSolar 100/30,ST solar charger,,st,solar/stations.json,installed,,st-battery,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+st-poe,power,,,,,ST PoE injector,"Feeds both ST radios. It latched off once (Nov 5, 2026).",st,outages/targets.json,installed,,st-battery,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+st-shunt,solar,,,Victron,SmartShunt 300 A,ST battery monitor,,st,solar/stations.json,installed,,st-battery,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+starlink,network,,,SpaceX,Starlink,Starlink,,dw,outages/targets.json,installed,internet,ups,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+ups,power,,,CyberPower,CP1500AVRLCD3,UPS,"1500 VA / 900 W; carries the server, Starlink, the Archer and the bridge radio.",dw,ups/README.md,installed,,,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed
+weather-station,sensor,,,Ambient Weather,,Weather station,Its console uploads to jasper-weather on the server.,dw,weather/README.md,installed,weather,,,,,2027-01-01T17:50:55Z,2027-01-01T17:50:55Z,seed

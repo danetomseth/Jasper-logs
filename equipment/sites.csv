@@ -1,0 +1,5 @@
+id,about,name,parent,station
+dw,"Headquarters: the ranch server, the Archer router, Starlink and the weather station",Double Wide,,
+st,Bridge relay between Double Wide and Juniper Butte,ST,dw,st
+jb,"VHF repeater, PTZ camera and the radio link on to the pond",Juniper Butte,st,juniper-butte
+pond,Pond power: the 48 V inverter and its battery,Pond Conex,jb,pond
