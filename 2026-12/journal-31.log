@@ -134,3 +134,8 @@
 14:15:31 init.scope: Stopped jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down.
 14:15:31 init.scope: Started jasper-outages.service - Jasper outage watch: checks every site on the ranch network each minute and logs what was down.
 14:20:12 jasper-trailcams: 248 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
+           (the same line 1 more time, until 3:20 PM)
+15:20:19 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+15:26:04 jasper-solar: Exception occurred during processing of request from ('100.89.105.44', 62152)
+15:26:04 jasper-solar: Traceback (most recent call last):
+15:26:04 jasper-solar: ConnectionResetError: [Errno 104] Connection reset by peer
