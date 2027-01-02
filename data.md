@@ -1,6 +1,6 @@
 # Ranch data
 
-Written by the ranch server at Sat Jan 2 2027, 6:16 AM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
+Written by the ranch server at Sat Jan 2 2027, 7:16 AM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
 
 ## solar
 
@@ -48,7 +48,7 @@ Covers: nothing (no /srv/ranch/firewatch/smoke/sightings.jsonl on the server).
 
 The ranch board as it is now: `board/tasks.csv`, `projects.csv`, `comments.csv`, `messages.csv`, `people.csv` (git history has every earlier version).
 
-Covers: 1 tasks, 0 projects, 0 comments, 56 messages, 2 users.
+Covers: 1 tasks, 0 projects, 0 comments, 57 messages, 2 users.
 
 ## incidents
 
