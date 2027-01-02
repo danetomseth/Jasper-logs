@@ -1,24 +1,24 @@
 # Ranch data
 
-Written by the ranch server at Fri Jan 1 2027, 11:16 PM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
+Written by the ranch server at Sat Jan 2 2027, 12:16 AM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
 
 ## solar
 
 Every reading from each solar station, about one a minute: `solar/YYYY-MM/<station>-DD.csv` (every value the gear gave). `solar/daily.csv`: a row a station a day (battery low/avg/high, solar and load kWh, kWh into and out of the battery, alarms). `solar/settings.csv`: what each station was set to and every change seen since (the page's own settings, and the pond inverter's settings registers).
 
-Covers: 2026-11-04 to 2027-01-01 (juniper-butte, pond, st).
+Covers: 2026-11-04 to 2027-01-02 (juniper-butte, pond, st).
 
 ## weather
 
 Every reading from the Double Wide weather station: `weather/YYYY-MM/DD.csv`. `weather/daily.csv`: high, low, humidity, wind, gusts, rain, pressure and how many readings were fire weather.
 
-Covers: 2026-11-05 to 2027-01-01.
+Covers: 2026-11-05 to 2027-01-02.
 
 ## pis
 
 Every report from each Pi (about one a minute): `pis/YYYY-MM/<pi>-DD.csv`; `pis/daily.csv` (restarts, quiet gaps, heat, ping, bridge); `pis/YYYY-MM/events.jsonl`; `pis/latest.json`. The server keeps only 30 days of these, so older ones are only here. A row with `sent_late` = yes is a reading the Pi kept while it couldn't reach the server (one every five minutes) and sent afterwards; `reports` and the quiet gaps count only what arrived at the time, `kept_readings` the ones sent late.
 
-Covers: 2026-12-04 to 2027-01-01 (jasper-pond).
+Covers: 2026-12-04 to 2027-01-02 (jasper-pond).
 
 ## ups
 
@@ -90,6 +90,6 @@ Covers: 0 notes, 0 smoke reviews.
 
 `trailcams/daily.csv`: photos a day by camera and animal, Dane's own cameras (the models' labels, with a person's correction where someone checked the photo). `trailcams/health/YYYY-MM/DD.csv`: each camera's status, battery and signal that day; `changes.jsonl`: cameras going dark, coming back, batteries turning critical.
 
-Covers: photos 2024-04-13 to 2026-12-31, health to 2027-01-01.
+Covers: photos 2024-04-13 to 2027-01-01, health to 2027-01-01.
 
 Never here: photos, the photos' labels, Dane's own stars and tags, logins, keys, invite codes, push tokens or calendar links. Keys, logins, emails and phone numbers are taken out of everything.
