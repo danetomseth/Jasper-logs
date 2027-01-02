@@ -1,6 +1,6 @@
 # Ranch data
 
-Written by the ranch server at Fri Jan 1 2027, 8:16 PM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
+Written by the ranch server at Fri Jan 1 2027, 9:16 PM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
 
 ## solar
 
