@@ -1,6 +1,6 @@
 # Ranch data
 
-Written by the ranch server at Sat Jan 2 2027, 12:16 AM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
+Written by the ranch server at Sat Jan 2 2027, 1:16 AM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
 
 ## solar
 
@@ -90,6 +90,6 @@ Covers: 0 notes, 0 smoke reviews.
 
 `trailcams/daily.csv`: photos a day by camera and animal, Dane's own cameras (the models' labels, with a person's correction where someone checked the photo). `trailcams/health/YYYY-MM/DD.csv`: each camera's status, battery and signal that day; `changes.jsonl`: cameras going dark, coming back, batteries turning critical.
 
-Covers: photos 2024-04-13 to 2027-01-01, health to 2027-01-01.
+Covers: photos 2024-04-13 to 2027-01-01, health to 2027-01-02.
 
 Never here: photos, the photos' labels, Dane's own stars and tags, logins, keys, invite codes, push tokens or calendar links. Keys, logins, emails and phone numbers are taken out of everything.
