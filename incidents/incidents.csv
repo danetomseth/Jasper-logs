@@ -1,4 +1,4 @@
 id,key,card,level,worst,source,kind,site,sites,assets,title,detail,also,first_seen,last_seen,count,clear_since,ack_at,ack_by,resolved_at,resolved_how,resolved_by,pushed_at,pushed_level,recovery_at
-1,trailcams,trailcams,Warning,Warning,trailcams,service,,,,Trail cams: 63 cameras dark,,,2027-01-01T17:50:54Z,2027-01-02T18:15:56Z,1,,,,,,,,,
-2,camera,camera,Warning,Warning,camera,service,jb,,ptz,PTZ camera: Can't reach the camera,,,2027-01-01T17:50:54Z,2027-01-02T18:15:56Z,1,,,,,,,,,
+1,trailcams,trailcams,Warning,Warning,trailcams,service,,,,Trail cams: 63 cameras dark,,,2027-01-01T17:50:54Z,2027-01-02T19:16:33Z,1,,,,,,,,,
+2,camera,camera,Warning,Warning,camera,service,jb,,ptz,PTZ camera: Can't reach the camera,,,2027-01-01T17:50:54Z,2027-01-02T19:16:33Z,1,,,,,,,,,
 3,pi:jasper-pond,pis,Warning,Warning,pis,pi,pond,,pond-pi,jasper-pond: The RS-485 bridge isn't running,,,2027-01-02T11:33:32Z,2027-01-02T11:33:56Z,1,2027-01-02T11:34:32Z,,,2027-01-02T11:34:32Z,It cleared by itself,,,,
