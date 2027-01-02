@@ -1,6 +1,6 @@
 # Ranch data
 
-Written by the ranch server at Sat Jan 2 2027, 3:16 AM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
+Written by the ranch server at Sat Jan 2 2027, 4:16 AM PST, every hour. Times in file names are ranch days; inside files `time_utc` is UTC and `time_local` ranch time. The outage log is `outages.md` and the `YYYY-MM/` folders at the top.
 
 ## solar
 
@@ -54,7 +54,7 @@ Covers: 1 tasks, 0 projects, 0 comments, 56 messages, 2 users.
 
 What went wrong and how it ended: `incidents/incidents.csv` (site, what, when it began and cleared, who acknowledged and closed it, whether a phone alert went out), `notes.csv`, `maintenance.csv` (planned-work windows). The server keeps 400 days; git history has the rest.
 
-Covers: 2 incidents, 0 notes, 0 maintenance windows.
+Covers: 3 incidents, 0 notes, 0 maintenance windows.
 
 ## equipment
 

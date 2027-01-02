@@ -3,7 +3,7 @@
   "first_utc": "2026-11-06T02:45:05Z",
   "ip": "192.168.0.106",
   "report": {
-   "agent": "9834efbc2ed5",
+   "agent": "53385f40300e",
    "bridge": {
     "listening": true,
     "ms": 58,
@@ -12,10 +12,10 @@
     "value": 65
    },
    "clock_synced": true,
-   "cpu_temp": 20.4,
+   "cpu_temp": 19.4,
    "disk": {
     "device": "/dev/nvme0n1p2",
-    "free": 233833005056,
+    "free": 233832947712,
     "kind": "NVMe",
     "total": 251479166976
    },
@@ -29,11 +29,11 @@
    ],
    "load": [
     0.0,
-    0.02,
+    0.0,
     0.0
    ],
    "memory": {
-    "available": 7891615744,
+    "available": 7892025344,
     "total": 8453963776
    },
    "model": "Raspberry Pi 5 Model B Rev 1.1",
@@ -43,7 +43,7 @@
     {
      "host": "192.168.0.1",
      "loss": 0,
-     "ms": 8.7
+     "ms": 8.9
     }
    ],
    "role": "pond",
@@ -68,10 +68,10 @@
     "state": "NeedsLogin"
    },
    "throttled": 0,
-   "time": 1798888519,
-   "uptime": 303407,
+   "time": 1798892168,
+   "uptime": 307056,
    "wifi": null
   },
-  "time_utc": "2027-01-02T11:15:19Z"
+  "time_utc": "2027-01-02T12:16:08Z"
  }
 }
