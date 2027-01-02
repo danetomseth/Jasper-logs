@@ -54,3 +54,4 @@
 18:20:12 jasper-trailcams: 248 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback
            (the same line 2 more times, until 8:20 PM)
 20:20:19 jasper-trailcams: /opt/jasper-automation/trailcams/cuddeback/venv/lib/python3.12/site-packages/yolov5/utils/general.py:34: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+21:20:12 jasper-trailcams: 252 listed, 0 new saved, 0 failed -> /srv/ranch/trailcams/cuddeback

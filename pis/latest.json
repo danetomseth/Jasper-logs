@@ -6,10 +6,10 @@
    "agent": "9834efbc2ed5",
    "bridge": {
     "listening": true,
-    "ms": 65,
+    "ms": 54,
     "ok": true,
     "port": 5020,
-    "value": 69
+    "value": 68
    },
    "clock_synced": true,
    "cpu_temp": 19.9,
@@ -33,7 +33,7 @@
     0.0
    ],
    "memory": {
-    "available": 7901691904,
+    "available": 7900823552,
     "total": 8453963776
    },
    "model": "Raspberry Pi 5 Model B Rev 1.1",
@@ -42,8 +42,8 @@
    "pings": [
     {
      "host": "192.168.0.1",
-     "loss": 0,
-     "ms": 10.3
+     "loss": 33,
+     "ms": 9.2
     }
    ],
    "role": "pond",
@@ -68,10 +68,10 @@
     "state": "NeedsLogin"
    },
    "throttled": 0,
-   "time": 1798866919,
-   "uptime": 281807,
+   "time": 1798870519,
+   "uptime": 285407,
    "wifi": null
   },
-  "time_utc": "2027-01-02T05:15:19Z"
+  "time_utc": "2027-01-02T06:15:20Z"
  }
 }
